@@ -1,0 +1,1472 @@
+{
+ "_meta": {
+  "name": "The State of the B2B Marketing Org \u2014 July 2026 snapshot",
+  "description": "Aggregate marketing hiring composition, seniority mix and disclosed base-pay bands derived from 472 open marketing job postings across 115 B2B SaaS companies. Hiring demand, not headcount.",
+  "snapshot": "July 2026",
+  "source": "https://crayonsandcalculators.com/reports/state-of-the-marketing-org",
+  "methodology": "https://crayonsandcalculators.com/methodology",
+  "creator": "Steven Dunston",
+  "publisher": "Crayons & Calculators",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Crayons & Calculators, The State of the B2B Marketing Org (July 2026). https://crayonsandcalculators.com/reports/state-of-the-marketing-org",
+  "coverage": {
+   "open_roles": 472,
+   "companies": 115,
+   "adjacent_roles": 205,
+   "comp_disclosure_pct": 37
+  },
+  "notIncluded": "Company-level rows, the company panel, and per-posting records are not published. These tables are aggregates only.",
+  "limits": [
+   "Hiring demand, not headcount: every figure is the composition of open roles.",
+   "Pay reflects the share of postings that disclose a range, not the whole market.",
+   "Head, VP and C-level seats fill largely through retained search and are under-observed in public postings.",
+   "Scale and public tiers are volume-heavy and concentrated in a few large companies; normalized cuts compare cleanly, raw totals do not."
+  ]
+ },
+ "functionMix": [
+  {
+   "label": "Demand gen & growth",
+   "pct": 25,
+   "color": "--crayon-blue"
+  },
+  {
+   "label": "Product marketing",
+   "pct": 17,
+   "color": "--crayon-green"
+  },
+  {
+   "label": "Content & creative",
+   "pct": 16,
+   "color": "--crayon-pink"
+  },
+  {
+   "label": "Events & field",
+   "pct": 13,
+   "color": "--crayon-orange"
+  },
+  {
+   "label": "Marketing ops",
+   "pct": 7,
+   "color": "--crayon-purple"
+  },
+  {
+   "label": "Comms & PR",
+   "pct": 6,
+   "color": "--crayon-green"
+  }
+ ],
+ "compBands": [
+  {
+   "level": "Junior IC",
+   "n": 5,
+   "median": 100,
+   "low": 89,
+   "high": 120
+  },
+  {
+   "level": "Mid IC",
+   "n": 56,
+   "median": 148,
+   "low": 78,
+   "high": 232
+  },
+  {
+   "level": "Senior IC",
+   "n": 56,
+   "median": 169,
+   "low": 98,
+   "high": 278
+  },
+  {
+   "level": "Staff / Principal",
+   "n": 16,
+   "median": 217,
+   "low": 150,
+   "high": 346
+  },
+  {
+   "level": "Manager",
+   "n": 7,
+   "median": 192,
+   "low": 185,
+   "high": 225
+  },
+  {
+   "level": "Head",
+   "n": 11,
+   "median": 258,
+   "low": 225,
+   "high": 366
+  },
+  {
+   "level": "Director",
+   "n": 23,
+   "median": 240,
+   "low": 170,
+   "high": 428
+  }
+ ],
+ "equity": {
+  "pct": 66,
+  "n": 95
+ },
+ "byStage": {
+  "order": [
+   "Series A",
+   "Series B",
+   "Series C/D",
+   "Scale",
+   "Public"
+  ],
+  "stages": [
+   {
+    "postings": 32,
+    "companies": 27,
+    "adjacentPostings": 20,
+    "leaderToIC": "1:5",
+    "midICpct": 62,
+    "seniorICpct": 12,
+    "icPct": 84,
+    "compCoveragePct": 47,
+    "functionMix": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 41,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 22,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Content & creative",
+      "pct": 19,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Leadership",
+      "pct": 6,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Events & field",
+      "pct": 3,
+      "color": "--crayon-orange"
+     },
+     {
+      "label": "Web & digital",
+      "pct": 3,
+      "color": "--crayon-yellow"
+     }
+    ],
+    "compBands": [
+     {
+      "level": "Mid IC",
+      "n": 10,
+      "median": 148,
+      "low": 105,
+      "high": 210
+     },
+     {
+      "level": "Senior IC",
+      "n": 2,
+      "median": 205,
+      "low": 190,
+      "high": 220
+     },
+     {
+      "level": "Director",
+      "n": 2,
+      "median": 180,
+      "low": 170,
+      "high": 189
+     }
+    ],
+    "midICMedian": 148,
+    "leaderPostings": 5,
+    "leaderCompanies": 3,
+    "leaderCompanyPct": 11,
+    "stage": "Series A",
+    "short": "A",
+    "rolesPerCompany": 1.2,
+    "topFunctions": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 41,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 22,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Content & creative",
+      "pct": 19,
+      "color": "--crayon-pink"
+     }
+    ],
+    "thin": false
+   },
+   {
+    "postings": 43,
+    "companies": 22,
+    "adjacentPostings": 15,
+    "leaderToIC": "1:20",
+    "midICpct": 51,
+    "seniorICpct": 26,
+    "icPct": 95,
+    "compCoveragePct": 56,
+    "functionMix": [
+     {
+      "label": "Content & creative",
+      "pct": 30,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 26,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 19,
+      "color": "--crayon-orange"
+     },
+     {
+      "label": "Demand gen & growth",
+      "pct": 16,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Marketing ops",
+      "pct": 5,
+      "color": "--crayon-purple"
+     },
+     {
+      "label": "Partner & channel",
+      "pct": 2,
+      "color": "--crayon-orange"
+     }
+    ],
+    "compBands": [
+     {
+      "level": "Mid IC",
+      "n": 12,
+      "median": 155,
+      "low": 128,
+      "high": 232
+     },
+     {
+      "level": "Senior IC",
+      "n": 8,
+      "median": 178,
+      "low": 160,
+      "high": 235
+     }
+    ],
+    "midICMedian": 155,
+    "leaderPostings": 2,
+    "leaderCompanies": 2,
+    "leaderCompanyPct": 9,
+    "stage": "Series B",
+    "short": "B",
+    "rolesPerCompany": 2.0,
+    "topFunctions": [
+     {
+      "label": "Content & creative",
+      "pct": 30,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 26,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 19,
+      "color": "--crayon-orange"
+     }
+    ],
+    "thin": false
+   },
+   {
+    "postings": 67,
+    "companies": 21,
+    "adjacentPostings": 31,
+    "leaderToIC": "1:10",
+    "midICpct": 33,
+    "seniorICpct": 22,
+    "icPct": 91,
+    "compCoveragePct": 19,
+    "functionMix": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 28,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 16,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 16,
+      "color": "--crayon-orange"
+     },
+     {
+      "label": "Content & creative",
+      "pct": 12,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Marketing ops",
+      "pct": 7,
+      "color": "--crayon-purple"
+     },
+     {
+      "label": "Lifecycle",
+      "pct": 6,
+      "color": "--crayon-red"
+     }
+    ],
+    "compBands": [
+     {
+      "level": "Mid IC",
+      "n": 4,
+      "median": 136,
+      "low": 122,
+      "high": 145
+     },
+     {
+      "level": "Senior IC",
+      "n": 2,
+      "median": 153,
+      "low": 145,
+      "high": 162
+     },
+     {
+      "level": "Staff / Principal",
+      "n": 2,
+      "median": 191,
+      "low": 162,
+      "high": 220
+     },
+     {
+      "level": "Manager",
+      "n": 3,
+      "median": 190,
+      "low": 185,
+      "high": 198
+     }
+    ],
+    "midICMedian": 136,
+    "leaderPostings": 6,
+    "leaderCompanies": 4,
+    "leaderCompanyPct": 19,
+    "stage": "Series C/D",
+    "short": "C/D",
+    "rolesPerCompany": 3.2,
+    "topFunctions": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 28,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 16,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 16,
+      "color": "--crayon-orange"
+     }
+    ],
+    "thin": false
+   },
+   {
+    "postings": 171,
+    "companies": 23,
+    "adjacentPostings": 55,
+    "leaderToIC": "1:5",
+    "midICpct": 32,
+    "seniorICpct": 31,
+    "icPct": 83,
+    "compCoveragePct": 47,
+    "functionMix": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 27,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Content & creative",
+      "pct": 20,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 15,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 11,
+      "color": "--crayon-orange"
+     },
+     {
+      "label": "Web & digital",
+      "pct": 8,
+      "color": "--crayon-yellow"
+     },
+     {
+      "label": "Comms & PR",
+      "pct": 6,
+      "color": "--crayon-green"
+     }
+    ],
+    "compBands": [
+     {
+      "level": "Junior IC",
+      "n": 4,
+      "median": 110,
+      "low": 95,
+      "high": 120
+     },
+     {
+      "level": "Mid IC",
+      "n": 20,
+      "median": 167,
+      "low": 104,
+      "high": 226
+     },
+     {
+      "level": "Senior IC",
+      "n": 31,
+      "median": 165,
+      "low": 122,
+      "high": 278
+     },
+     {
+      "level": "Staff / Principal",
+      "n": 8,
+      "median": 210,
+      "low": 150,
+      "high": 275
+     },
+     {
+      "level": "Manager",
+      "n": 2,
+      "median": 205,
+      "low": 192,
+      "high": 218
+     },
+     {
+      "level": "Head",
+      "n": 7,
+      "median": 258,
+      "low": 235,
+      "high": 366
+     },
+     {
+      "level": "Director",
+      "n": 8,
+      "median": 230,
+      "low": 195,
+      "high": 382
+     }
+    ],
+    "midICMedian": 167,
+    "leaderPostings": 29,
+    "leaderCompanies": 13,
+    "leaderCompanyPct": 57,
+    "stage": "Scale",
+    "short": "Scale",
+    "rolesPerCompany": 7.4,
+    "topFunctions": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 27,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Content & creative",
+      "pct": 20,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 15,
+      "color": "--crayon-green"
+     }
+    ],
+    "thin": false
+   },
+   {
+    "postings": 159,
+    "companies": 22,
+    "adjacentPostings": 84,
+    "leaderToIC": "1:4",
+    "midICpct": 28,
+    "seniorICpct": 29,
+    "icPct": 79,
+    "compCoveragePct": 26,
+    "functionMix": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 20,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 17,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 14,
+      "color": "--crayon-orange"
+     },
+     {
+      "label": "Comms & PR",
+      "pct": 10,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Content & creative",
+      "pct": 10,
+      "color": "--crayon-pink"
+     },
+     {
+      "label": "Marketing ops",
+      "pct": 10,
+      "color": "--crayon-purple"
+     }
+    ],
+    "compBands": [
+     {
+      "level": "Mid IC",
+      "n": 10,
+      "median": 133,
+      "low": 78,
+      "high": 171
+     },
+     {
+      "level": "Senior IC",
+      "n": 13,
+      "median": 173,
+      "low": 98,
+      "high": 254
+     },
+     {
+      "level": "Staff / Principal",
+      "n": 5,
+      "median": 228,
+      "low": 225,
+      "high": 346
+     },
+     {
+      "level": "Head",
+      "n": 2,
+      "median": 268,
+      "low": 225,
+      "high": 311
+     },
+     {
+      "level": "Director",
+      "n": 11,
+      "median": 252,
+      "low": 202,
+      "high": 428
+     }
+    ],
+    "midICMedian": 133,
+    "leaderPostings": 33,
+    "leaderCompanies": 14,
+    "leaderCompanyPct": 64,
+    "stage": "Public",
+    "short": "Public",
+    "rolesPerCompany": 7.2,
+    "topFunctions": [
+     {
+      "label": "Demand gen & growth",
+      "pct": 20,
+      "color": "--crayon-blue"
+     },
+     {
+      "label": "Product marketing",
+      "pct": 17,
+      "color": "--crayon-green"
+     },
+     {
+      "label": "Events & field",
+      "pct": 14,
+      "color": "--crayon-orange"
+     }
+    ],
+    "thin": false
+   }
+  ]
+ },
+ "ownership": {
+  "pe": {
+   "postings": 43,
+   "companies": 13,
+   "adjacentPostings": 21,
+   "leaderToIC": "1:4",
+   "midICpct": 42,
+   "seniorICpct": 19,
+   "icPct": 81,
+   "compCoveragePct": 28,
+   "functionMix": [
+    {
+     "label": "Demand gen & growth",
+     "pct": 28,
+     "color": "--crayon-blue"
+    },
+    {
+     "label": "Content & creative",
+     "pct": 16,
+     "color": "--crayon-pink"
+    },
+    {
+     "label": "Web & digital",
+     "pct": 12,
+     "color": "--crayon-yellow"
+    },
+    {
+     "label": "Events & field",
+     "pct": 12,
+     "color": "--crayon-orange"
+    },
+    {
+     "label": "Product marketing",
+     "pct": 12,
+     "color": "--crayon-green"
+    },
+    {
+     "label": "Partner & channel",
+     "pct": 9,
+     "color": "--crayon-orange"
+    }
+   ],
+   "compBands": [
+    {
+     "level": "Mid IC",
+     "n": 7,
+     "median": 105,
+     "low": 92,
+     "high": 135
+    },
+    {
+     "level": "Senior IC",
+     "n": 2,
+     "median": 137,
+     "low": 135,
+     "high": 140
+    },
+    {
+     "level": "Director",
+     "n": 3,
+     "median": 160,
+     "low": 136,
+     "high": 189
+    }
+   ],
+   "midICMedian": 105,
+   "leaderPostings": 8,
+   "leaderCompanies": 5,
+   "leaderCompanyPct": 38,
+   "rolesPerCompany": 3.3,
+   "topFunctions": [
+    {
+     "label": "Demand gen & growth",
+     "pct": 28,
+     "color": "--crayon-blue"
+    },
+    {
+     "label": "Content & creative",
+     "pct": 16,
+     "color": "--crayon-pink"
+    },
+    {
+     "label": "Web & digital",
+     "pct": 12,
+     "color": "--crayon-yellow"
+    }
+   ]
+  },
+  "independent": {
+   "postings": 330,
+   "companies": 45,
+   "adjacentPostings": 139,
+   "leaderToIC": "1:4",
+   "midICpct": 30,
+   "seniorICpct": 30,
+   "icPct": 81,
+   "compCoveragePct": 37,
+   "functionMix": [
+    {
+     "label": "Demand gen & growth",
+     "pct": 24,
+     "color": "--crayon-blue"
+    },
+    {
+     "label": "Product marketing",
+     "pct": 16,
+     "color": "--crayon-green"
+    },
+    {
+     "label": "Content & creative",
+     "pct": 15,
+     "color": "--crayon-pink"
+    },
+    {
+     "label": "Events & field",
+     "pct": 12,
+     "color": "--crayon-orange"
+    },
+    {
+     "label": "Comms & PR",
+     "pct": 8,
+     "color": "--crayon-green"
+    },
+    {
+     "label": "Marketing ops",
+     "pct": 8,
+     "color": "--crayon-purple"
+    }
+   ],
+   "compBands": [
+    {
+     "level": "Junior IC",
+     "n": 4,
+     "median": 110,
+     "low": 95,
+     "high": 120
+    },
+    {
+     "level": "Mid IC",
+     "n": 30,
+     "median": 151,
+     "low": 78,
+     "high": 226
+    },
+    {
+     "level": "Senior IC",
+     "n": 44,
+     "median": 166,
+     "low": 98,
+     "high": 278
+    },
+    {
+     "level": "Staff / Principal",
+     "n": 13,
+     "median": 213,
+     "low": 150,
+     "high": 346
+    },
+    {
+     "level": "Manager",
+     "n": 3,
+     "median": 218,
+     "low": 192,
+     "high": 225
+    },
+    {
+     "level": "Head",
+     "n": 9,
+     "median": 258,
+     "low": 225,
+     "high": 366
+    },
+    {
+     "level": "Director",
+     "n": 19,
+     "median": 248,
+     "low": 195,
+     "high": 428
+    }
+   ],
+   "midICMedian": 151,
+   "leaderPostings": 62,
+   "leaderCompanies": 27,
+   "leaderCompanyPct": 60,
+   "rolesPerCompany": 7.3,
+   "topFunctions": [
+    {
+     "label": "Demand gen & growth",
+     "pct": 24,
+     "color": "--crayon-blue"
+    },
+    {
+     "label": "Product marketing",
+     "pct": 16,
+     "color": "--crayon-green"
+    },
+    {
+     "label": "Content & creative",
+     "pct": 15,
+     "color": "--crayon-pink"
+    }
+   ]
+  }
+ },
+ "functionByStage": {
+  "stages": [
+   "A",
+   "B",
+   "C/D",
+   "Scale",
+   "Public"
+  ],
+  "series": [
+   {
+    "label": "Demand gen",
+    "color": "#005DDA",
+    "pct": [
+     41,
+     16,
+     28,
+     27,
+     20
+    ]
+   },
+   {
+    "label": "Content",
+    "color": "#B51E7B",
+    "pct": [
+     19,
+     30,
+     12,
+     20,
+     10
+    ]
+   },
+   {
+    "label": "Product mktg",
+    "color": "#067A43",
+    "pct": [
+     22,
+     26,
+     16,
+     15,
+     17
+    ]
+   },
+   {
+    "label": "Events & field",
+    "color": "#C43C0E",
+    "pct": [
+     3,
+     19,
+     16,
+     11,
+     14
+    ]
+   },
+   {
+    "label": "Marketing ops",
+    "color": "#B08900",
+    "pct": [
+     3,
+     5,
+     7,
+     6,
+     10
+    ]
+   }
+  ]
+ },
+ "compByStage": {
+  "stages": [
+   "A",
+   "B",
+   "C/D",
+   "Scale",
+   "Public"
+  ],
+  "series": [
+   {
+    "label": "Mid IC",
+    "color": "#005DDA",
+    "median": [
+     148,
+     155,
+     136,
+     167,
+     133
+    ]
+   },
+   {
+    "label": "Senior IC",
+    "color": "#067A43",
+    "median": [
+     205,
+     178,
+     153,
+     165,
+     173
+    ]
+   },
+   {
+    "label": "Director",
+    "color": "#C43C0E",
+    "median": [
+     180,
+     null,
+     null,
+     230,
+     252
+    ]
+   },
+   {
+    "label": "Head",
+    "color": "#B51E7B",
+    "median": [
+     null,
+     null,
+     null,
+     258,
+     268
+    ]
+   }
+  ]
+ },
+ "referenceMatrix": {
+  "stages": [
+   "A",
+   "B",
+   "C/D",
+   "Scale",
+   "Public"
+  ],
+  "functions": [
+   {
+    "key": "Demand Gen/Growth",
+    "label": "Demand gen & growth",
+    "color": "--crayon-blue",
+    "total": 117,
+    "byStage": [
+     13,
+     7,
+     19,
+     46,
+     32
+    ],
+    "examples": [
+     "Growth Marketing Manager",
+     "Performance Marketing Manager ",
+     "Growth Marketer"
+    ],
+    "subfunctions": [
+     {
+      "name": "Growth",
+      "count": 48,
+      "medianComp": 198,
+      "compN": 17
+     },
+     {
+      "name": "Demand Generation",
+      "count": 36,
+      "medianComp": 173,
+      "compN": 15
+     },
+     {
+      "name": "Performance & Paid Media",
+      "count": 19,
+      "medianComp": 165,
+      "compN": 8
+     },
+     {
+      "name": "ABM",
+      "count": 7,
+      "medianComp": null,
+      "compN": 1
+     },
+     {
+      "name": "Campaigns",
+      "count": 7,
+      "medianComp": null,
+      "compN": 1
+     }
+    ],
+    "medianComp": 176,
+    "compN": 42
+   },
+   {
+    "key": "Product Marketing",
+    "label": "Product marketing",
+    "color": "--crayon-green",
+    "total": 81,
+    "byStage": [
+     7,
+     11,
+     11,
+     25,
+     27
+    ],
+    "examples": [
+     "Product Marketing Manager",
+     "Senior Product Marketing Manager",
+     "Product Marketing"
+    ],
+    "subfunctions": [
+     {
+      "name": "Product Marketing",
+      "count": 65,
+      "medianComp": 191,
+      "compN": 23
+     },
+     {
+      "name": "Technical Product Marketing",
+      "count": 9,
+      "medianComp": 218,
+      "compN": 4
+     },
+     {
+      "name": "Competitive & Market Intelligence",
+      "count": 7,
+      "medianComp": 195,
+      "compN": 5
+     }
+    ],
+    "medianComp": 206,
+    "compN": 32
+   },
+   {
+    "key": "Content/Brand/Creative",
+    "label": "Content & creative",
+    "color": "--crayon-pink",
+    "total": 77,
+    "byStage": [
+     6,
+     13,
+     8,
+     34,
+     16
+    ],
+    "examples": [
+     "Brand Designer",
+     "Graphic Designer",
+     "Content Marketing Manager"
+    ],
+    "subfunctions": [
+     {
+      "name": "Design & Creative",
+      "count": 34,
+      "medianComp": 203,
+      "compN": 16
+     },
+     {
+      "name": "Content & Copywriting",
+      "count": 17,
+      "medianComp": 141,
+      "compN": 6
+     },
+     {
+      "name": "Social Media",
+      "count": 12,
+      "medianComp": 178,
+      "compN": 4
+     },
+     {
+      "name": "Brand",
+      "count": 9,
+      "medianComp": 252,
+      "compN": 5
+     },
+     {
+      "name": "Video & Multimedia",
+      "count": 5,
+      "medianComp": 125,
+      "compN": 2
+     }
+    ],
+    "medianComp": 175,
+    "compN": 33
+   },
+   {
+    "key": "Events/Field",
+    "label": "Events & field",
+    "color": "--crayon-orange",
+    "total": 61,
+    "byStage": [
+     1,
+     8,
+     11,
+     18,
+     23
+    ],
+    "examples": [
+     "Field Marketing Manager",
+     "Senior Field Marketing Manager ",
+     "Field Marketing Manager, EMEA"
+    ],
+    "subfunctions": [
+     {
+      "name": "Field Marketing",
+      "count": 40,
+      "medianComp": 149,
+      "compN": 12
+     },
+     {
+      "name": "Events & Webinars",
+      "count": 21,
+      "medianComp": 180,
+      "compN": 9
+     }
+    ],
+    "medianComp": 150,
+    "compN": 21
+   },
+   {
+    "key": "Marketing Ops/Analytics",
+    "label": "Marketing ops",
+    "color": "--crayon-purple",
+    "total": 34,
+    "byStage": [
+     1,
+     2,
+     5,
+     10,
+     16
+    ],
+    "examples": [
+     "Marketing Operations Manager",
+     "AI & Marketing Automation Manager",
+     "Marketing Analytics Lead "
+    ],
+    "subfunctions": [
+     {
+      "name": "Marketing Operations",
+      "count": 26,
+      "medianComp": 152,
+      "compN": 10
+     },
+     {
+      "name": "Analytics & Data",
+      "count": 8,
+      "medianComp": 195,
+      "compN": 2
+     }
+    ],
+    "medianComp": 152,
+    "compN": 12
+   },
+   {
+    "key": "Comms/PR",
+    "label": "Comms & PR",
+    "color": "--crayon-green",
+    "total": 29,
+    "byStage": [
+     0,
+     0,
+     2,
+     11,
+     16
+    ],
+    "examples": [
+     "Director, Analyst Relations",
+     "Senior Manager, Brand & Communications",
+     "Director, International Communications"
+    ],
+    "subfunctions": [
+     {
+      "name": "Communications & PR",
+      "count": 26,
+      "medianComp": 192,
+      "compN": 11
+     },
+     {
+      "name": "Analyst Relations",
+      "count": 3,
+      "medianComp": null,
+      "compN": 0
+     }
+    ],
+    "medianComp": 192,
+    "compN": 11
+   },
+   {
+    "key": "Web/Digital",
+    "label": "Web & digital",
+    "color": "--crayon-yellow",
+    "total": 28,
+    "byStage": [
+     1,
+     0,
+     3,
+     14,
+     10
+    ],
+    "examples": [
+     "AI Strategist, SEO & GEO",
+     "Senior SEO Manager - Citation Outreach",
+     "Software Engineering Manager, Web"
+    ],
+    "subfunctions": [
+     {
+      "name": "SEO & AEO",
+      "count": 14,
+      "medianComp": 145,
+      "compN": 5
+     },
+     {
+      "name": "Web Platform & Dev",
+      "count": 9,
+      "medianComp": 122,
+      "compN": 5
+     },
+     {
+      "name": "Digital & CRO",
+      "count": 5,
+      "medianComp": null,
+      "compN": 1
+     }
+    ],
+    "medianComp": 137,
+    "compN": 11
+   },
+   {
+    "key": "Partner/Channel",
+    "label": "Partner & channel",
+    "color": "--crayon-orange",
+    "total": 18,
+    "byStage": [
+     1,
+     1,
+     2,
+     5,
+     9
+    ],
+    "examples": [
+     "Senior Partner Marketing Manager",
+     "Channel Marketing Manager",
+     "Head of Affiliate Partnerships"
+    ],
+    "subfunctions": [
+     {
+      "name": "Partner Marketing",
+      "count": 13,
+      "medianComp": 202,
+      "compN": 4
+     },
+     {
+      "name": "Channel Marketing",
+      "count": 5,
+      "medianComp": null,
+      "compN": 1
+     }
+    ],
+    "medianComp": 192,
+    "compN": 5
+   },
+   {
+    "key": "Lifecycle/Customer Mktg",
+    "label": "Lifecycle",
+    "color": "--crayon-red",
+    "total": 17,
+    "byStage": [
+     0,
+     0,
+     4,
+     7,
+     6
+    ],
+    "examples": [
+     "Customer Marketing Manager",
+     "Senior Lifecycle Marketing Manager",
+     "Customer Advocacy Intern"
+    ],
+    "subfunctions": [
+     {
+      "name": "Lifecycle & Email",
+      "count": 10,
+      "medianComp": 114,
+      "compN": 3
+     },
+     {
+      "name": "Customer Marketing & Advocacy",
+      "count": 5,
+      "medianComp": null,
+      "compN": 1
+     },
+     {
+      "name": "Retention & Expansion",
+      "count": 2,
+      "medianComp": null,
+      "compN": 0
+     }
+    ],
+    "medianComp": 131,
+    "compN": 4
+   },
+   {
+    "key": "Marketing Leadership",
+    "label": "Leadership",
+    "color": "--crayon-blue",
+    "total": 10,
+    "byStage": [
+     2,
+     1,
+     2,
+     1,
+     4
+    ],
+    "examples": [
+     "Executive Coordinator, CMO Office",
+     "Head of Marketing",
+     "VP, Marketing"
+    ],
+    "subfunctions": [
+     {
+      "name": "Marketing Leadership",
+      "count": 10,
+      "medianComp": 208,
+      "compN": 3
+     }
+    ],
+    "medianComp": 208,
+    "compN": 3
+   }
+  ]
+ },
+ "allFunctionsByStage": {
+  "stages": [
+   "A",
+   "B",
+   "C/D",
+   "Scale",
+   "Public"
+  ],
+  "series": [
+   {
+    "label": "Demand gen & growth",
+    "color": "--crayon-blue",
+    "total": 117,
+    "pct": [
+     41,
+     16,
+     28,
+     27,
+     20
+    ]
+   },
+   {
+    "label": "Product marketing",
+    "color": "--crayon-green",
+    "total": 81,
+    "pct": [
+     22,
+     26,
+     16,
+     15,
+     17
+    ]
+   },
+   {
+    "label": "Content & creative",
+    "color": "--crayon-pink",
+    "total": 77,
+    "pct": [
+     19,
+     30,
+     12,
+     20,
+     10
+    ]
+   },
+   {
+    "label": "Events & field",
+    "color": "--crayon-orange",
+    "total": 61,
+    "pct": [
+     3,
+     19,
+     16,
+     11,
+     14
+    ]
+   },
+   {
+    "label": "Marketing ops",
+    "color": "--crayon-purple",
+    "total": 34,
+    "pct": [
+     3,
+     5,
+     7,
+     6,
+     10
+    ]
+   },
+   {
+    "label": "Comms & PR",
+    "color": "--crayon-green",
+    "total": 29,
+    "pct": [
+     0,
+     0,
+     3,
+     6,
+     10
+    ]
+   },
+   {
+    "label": "Web & digital",
+    "color": "--crayon-yellow",
+    "total": 28,
+    "pct": [
+     3,
+     0,
+     4,
+     8,
+     6
+    ]
+   },
+   {
+    "label": "Partner & channel",
+    "color": "--crayon-orange",
+    "total": 18,
+    "pct": [
+     3,
+     2,
+     3,
+     3,
+     6
+    ]
+   },
+   {
+    "label": "Lifecycle",
+    "color": "--crayon-red",
+    "total": 17,
+    "pct": [
+     0,
+     0,
+     6,
+     4,
+     4
+    ]
+   },
+   {
+    "label": "Leadership",
+    "color": "--crayon-blue",
+    "total": 10,
+    "pct": [
+     6,
+     2,
+     3,
+     1,
+     3
+    ]
+   }
+  ]
+ }
+}

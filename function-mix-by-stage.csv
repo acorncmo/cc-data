@@ -1,0 +1,26 @@
+function,stage,share_of_open_roles_pct
+Demand gen,A,41
+Demand gen,B,16
+Demand gen,C/D,28
+Demand gen,Scale,27
+Demand gen,Public,20
+Content,A,19
+Content,B,30
+Content,C/D,12
+Content,Scale,20
+Content,Public,10
+Product mktg,A,22
+Product mktg,B,26
+Product mktg,C/D,16
+Product mktg,Scale,15
+Product mktg,Public,17
+Events & field,A,3
+Events & field,B,19
+Events & field,C/D,16
+Events & field,Scale,11
+Events & field,Public,14
+Marketing ops,A,3
+Marketing ops,B,5
+Marketing ops,C/D,7
+Marketing ops,Scale,6
+Marketing ops,Public,10

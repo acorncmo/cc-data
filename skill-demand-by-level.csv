@@ -1,0 +1,15 @@
+skill,level,track,postings_naming_it,postings_in_cell,share_pct,ci95_low_pct,ci95_high_pct
+People management,Junior IC,IC,0,32,0.0,0.0,10.7
+People management,Mid IC,IC,5,179,2.8,1.2,6.4
+People management,Senior IC,IC,5,133,3.8,1.6,8.5
+People management,Staff/Principal (IC),IC,0,30,0.0,0.0,11.4
+People management,Manager,Management,11,27,40.7,24.5,59.3
+People management,Director,Management,19,62,30.6,20.6,43.0
+People management,Head,Management,6,23,26.1,12.5,46.5
+AI workflow automation,Junior IC,IC,12,32,37.5,22.9,54.7
+AI workflow automation,Mid IC,IC,47,179,26.3,20.4,33.2
+AI workflow automation,Senior IC,IC,44,133,33.1,25.7,41.5
+AI workflow automation,Staff/Principal (IC),IC,8,30,26.7,14.2,44.4
+AI workflow automation,Manager,Management,7,27,25.9,13.2,44.7
+AI workflow automation,Director,Management,23,62,37.1,26.2,49.5
+AI workflow automation,Head,Management,4,23,17.4,7.0,37.1

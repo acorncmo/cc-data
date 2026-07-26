@@ -1,0 +1,59 @@
+function,tool,postings_naming_it,share_of_function_postings_pct
+Content/Brand/Creative,Figma,29,37.2
+Content/Brand/Creative,Adobe Creative Suite,17,21.8
+Content/Brand/Creative,Canva,9,11.5
+Content/Brand/Creative,Claude / Anthropic,8,10.3
+Content/Brand/Creative,ChatGPT / OpenAI,7,9.0
+Content/Brand/Creative,Notion,5,6.4
+Content/Brand/Creative,Sprout Social,4,5.1
+Content/Brand/Creative,Wrike,4,5.1
+Events/Field,Salesforce,40,56.3
+Events/Field,Marketo,17,23.9
+Events/Field,HubSpot,14,19.7
+Events/Field,Pardot,13,18.3
+Events/Field,Notion,6,8.5
+Events/Field,ChatGPT / OpenAI,5,7.0
+Events/Field,Tableau,5,7.0
+Events/Field,6sense,4,5.6
+Marketing Ops/Analytics,Salesforce,18,62.1
+Marketing Ops/Analytics,Marketo,15,51.7
+Marketing Ops/Analytics,Claude / Anthropic,9,31.0
+Marketing Ops/Analytics,Looker,6,20.7
+Marketing Ops/Analytics,LeanData,6,20.7
+Marketing Ops/Analytics,Clay,5,17.2
+Marketing Ops/Analytics,ChatGPT / OpenAI,5,17.2
+Marketing Ops/Analytics,Tableau,5,17.2
+Web/Digital,Claude / Anthropic,7,26.9
+Web/Digital,Ahrefs,5,19.2
+Web/Digital,ChatGPT / OpenAI,5,19.2
+Web/Digital,Perplexity,4,15.4
+Web/Digital,Webflow,4,15.4
+Web/Digital,Figma,4,15.4
+Web/Digital,Semrush,4,15.4
+Web/Digital,Google Analytics,4,15.4
+Product Marketing,Claude / Anthropic,7,7.9
+Product Marketing,Notion,5,5.6
+Product Marketing,Gong,5,5.6
+Product Marketing,ChatGPT / OpenAI,5,5.6
+Product Marketing,Salesforce,4,4.5
+Product Marketing,Snowflake,4,4.5
+Product Marketing,Highspot,4,4.5
+Product Marketing,Clay,2,2.2
+Lifecycle/Customer Mktg,Salesforce,6,30.0
+Lifecycle/Customer Mktg,Marketo,6,30.0
+Lifecycle/Customer Mktg,Notion,2,10.0
+Lifecycle/Customer Mktg,Claude / Anthropic,2,10.0
+Lifecycle/Customer Mktg,Tableau,2,10.0
+Demand Gen/Growth,Salesforce,34,33.0
+Demand Gen/Growth,HubSpot,18,17.5
+Demand Gen/Growth,Claude / Anthropic,17,16.5
+Demand Gen/Growth,ChatGPT / OpenAI,16,15.5
+Demand Gen/Growth,Marketo,15,14.6
+Demand Gen/Growth,Google Analytics,11,10.7
+Demand Gen/Growth,6sense,10,9.7
+Demand Gen/Growth,Clay,9,8.7
+Partner/Channel,Salesforce,5,17.2
+Partner/Channel,HubSpot,3,10.3
+Partner/Channel,Monday.com,3,10.3
+Partner/Channel,Snowflake,2,6.9
+Marketing Leadership,Claude / Anthropic,3,30.0

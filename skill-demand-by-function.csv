@@ -1,0 +1,81 @@
+function,skill,postings_naming_it,share_of_function_postings_pct
+Content/Brand/Creative,Cross-functional leadership,35,44.9
+Content/Brand/Creative,Stakeholder management,30,38.5
+Content/Brand/Creative,Storytelling,27,34.6
+Content/Brand/Creative,AI workflow automation,22,28.2
+Content/Brand/Creative,Product launch,21,26.9
+Content/Brand/Creative,Messaging,18,23.1
+Content/Brand/Creative,Content strategy,16,20.5
+Content/Brand/Creative,Video production,14,17.9
+Events/Field,Event management,66,93.0
+Events/Field,Cross-functional leadership,46,64.8
+Events/Field,Stakeholder management,39,54.9
+Events/Field,Demand generation,37,52.1
+Events/Field,Project management,36,50.7
+Events/Field,ABM,27,38.0
+Events/Field,Messaging,24,33.8
+Events/Field,Budget management,21,29.6
+Marketing Ops/Analytics,Stakeholder management,20,69.0
+Marketing Ops/Analytics,Cross-functional leadership,19,65.5
+Marketing Ops/Analytics,Data visualisation,14,48.3
+Marketing Ops/Analytics,AI workflow automation,12,41.4
+Marketing Ops/Analytics,SQL,10,34.5
+Marketing Ops/Analytics,Marketing automation,10,34.5
+Marketing Ops/Analytics,Experimentation,9,31.0
+Marketing Ops/Analytics,Segmentation,9,31.0
+Web/Digital,Cross-functional leadership,20,76.9
+Web/Digital,SEO,18,69.2
+Web/Digital,AEO / GEO,14,53.8
+Web/Digital,Generative AI,12,46.2
+Web/Digital,Stakeholder management,12,46.2
+Web/Digital,Experimentation,10,38.5
+Web/Digital,Content strategy,7,26.9
+Web/Digital,AI workflow automation,7,26.9
+Product Marketing,Messaging,81,91.0
+Product Marketing,Positioning,77,86.5
+Product Marketing,Cross-functional leadership,53,59.6
+Product Marketing,Product launch,45,50.6
+Product Marketing,Sales enablement,42,47.2
+Product Marketing,Stakeholder management,34,38.2
+Product Marketing,Competitive intelligence,31,34.8
+Product Marketing,Demand generation,27,30.3
+Lifecycle/Customer Mktg,Cross-functional leadership,17,85.0
+Lifecycle/Customer Mktg,Stakeholder management,8,40.0
+Lifecycle/Customer Mktg,Segmentation,7,35.0
+Lifecycle/Customer Mktg,Messaging,6,30.0
+Lifecycle/Customer Mktg,Localisation,5,25.0
+Lifecycle/Customer Mktg,Lifecycle marketing,5,25.0
+Lifecycle/Customer Mktg,Storytelling,4,20.0
+Lifecycle/Customer Mktg,Demand generation,4,20.0
+Demand Gen/Growth,Cross-functional leadership,63,61.2
+Demand Gen/Growth,Demand generation,51,49.5
+Demand Gen/Growth,Messaging,45,43.7
+Demand Gen/Growth,Stakeholder management,44,42.7
+Demand Gen/Growth,AI workflow automation,35,34.0
+Demand Gen/Growth,ABM,26,25.2
+Demand Gen/Growth,Experimentation,25,24.3
+Demand Gen/Growth,Data visualisation,22,21.4
+Comms/PR,Cross-functional leadership,21,56.8
+Comms/PR,AI workflow automation,18,48.6
+Comms/PR,Messaging,16,43.2
+Comms/PR,Public relations,16,43.2
+Comms/PR,Storytelling,16,43.2
+Comms/PR,Positioning,14,37.8
+Comms/PR,Stakeholder management,13,35.1
+Comms/PR,People management,10,27.0
+Partner/Channel,Stakeholder management,21,72.4
+Partner/Channel,Cross-functional leadership,20,69.0
+Partner/Channel,Partner marketing,19,65.5
+Partner/Channel,Demand generation,9,31.0
+Partner/Channel,Positioning,7,24.1
+Partner/Channel,Messaging,7,24.1
+Partner/Channel,AI workflow automation,7,24.1
+Partner/Channel,Event management,6,20.7
+Marketing Leadership,Cross-functional leadership,7,70.0
+Marketing Leadership,Demand generation,6,60.0
+Marketing Leadership,Stakeholder management,5,50.0
+Marketing Leadership,Event management,5,50.0
+Marketing Leadership,ABM,3,30.0
+Marketing Leadership,Partner marketing,3,30.0
+Marketing Leadership,Storytelling,2,20.0
+Marketing Leadership,Data visualisation,2,20.0

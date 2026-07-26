@@ -1,0 +1,51 @@
+function,stage,open_roles
+Demand gen & growth,A,13
+Demand gen & growth,B,7
+Demand gen & growth,C/D,19
+Demand gen & growth,Scale,46
+Demand gen & growth,Public,32
+Product marketing,A,7
+Product marketing,B,11
+Product marketing,C/D,11
+Product marketing,Scale,25
+Product marketing,Public,27
+Content & creative,A,6
+Content & creative,B,13
+Content & creative,C/D,8
+Content & creative,Scale,34
+Content & creative,Public,16
+Events & field,A,1
+Events & field,B,8
+Events & field,C/D,11
+Events & field,Scale,18
+Events & field,Public,23
+Marketing ops,A,1
+Marketing ops,B,2
+Marketing ops,C/D,5
+Marketing ops,Scale,10
+Marketing ops,Public,16
+Comms & PR,A,0
+Comms & PR,B,0
+Comms & PR,C/D,2
+Comms & PR,Scale,11
+Comms & PR,Public,16
+Web & digital,A,1
+Web & digital,B,0
+Web & digital,C/D,3
+Web & digital,Scale,14
+Web & digital,Public,10
+Partner & channel,A,1
+Partner & channel,B,1
+Partner & channel,C/D,2
+Partner & channel,Scale,5
+Partner & channel,Public,9
+Lifecycle,A,0
+Lifecycle,B,0
+Lifecycle,C/D,4
+Lifecycle,Scale,7
+Lifecycle,Public,6
+Leadership,A,2
+Leadership,B,1
+Leadership,C/D,2
+Leadership,Scale,1
+Leadership,Public,4

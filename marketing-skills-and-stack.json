@@ -1,0 +1,3437 @@
+{
+ "_meta": {
+  "name": "B2B marketing skills and martech demand \u2014 July 25, 2026 snapshot",
+  "description": "Tool and skill demand extracted from 492 open B2B marketing job descriptions across 129 companies, matched against a 108-tool and 48-skill vocabulary. Hiring demand, not deployment.",
+  "snapshot": "July 25, 2026",
+  "source": "https://crayonsandcalculators.com/reports/marketing-skills-and-stack",
+  "methodology": "https://crayonsandcalculators.com/methodology",
+  "creator": "Steven Dunston",
+  "publisher": "Crayons & Calculators",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Crayons & Calculators, The B2B Marketing Skills & Stack Report. https://crayonsandcalculators.com/reports/marketing-skills-and-stack",
+  "coverage": {
+   "core_postings": 570,
+   "postings_with_description": 492,
+   "description_coverage_pct": 86.3,
+   "companies": 129,
+   "denominator": "core postings carrying a job description"
+  },
+  "relatedDataset": {
+   "name": "The State of the B2B Marketing Org \u2014 July 2026 snapshot",
+   "snapshot": "July 2026",
+   "note": "A DIFFERENT snapshot of the same panel. Totals are not meant to reconcile: postings appear and disappear, so each pull is a new sample rather than a correction to the last."
+  },
+  "notIncluded": "Raw job-description text is never stored. Each posting is reduced to a mention set at pull time and the text is discarded. The company panel and per-posting records are not published.",
+  "limits": [
+   "A mention is evidence of hiring demand for a skill or tool, not proof the tool is deployed.",
+   "Shares are over core postings that carry a description. Boards differ in whether they expose description text, so this is its own sample.",
+   "Self-mentions are removed: a vendor names itself constantly in its own postings, and twenty panel companies are also entries in the tool vocabulary.",
+   "Ambiguous product names (Segment, Amplitude, Drift, Notion, Clay and others) are matched case-sensitively and screened by context, so genuine mentions written in lower case are missed rather than over-counted.",
+   "Cells below 10 postings are suppressed rather than shown.",
+   "Published shares carry a 95% Wilson interval, and any claim that two cells differ carries an exact test. Small cells produce large-looking differences that do not survive one."
+  ]
+ },
+ "coverage": {
+  "postingsNamingAnyTool": 268,
+  "postingsNamingAnyToolPct": 54.5,
+  "medianToolsPerPosting": 1,
+  "selfNamedCompanies": 21,
+  "aboveHeadPostings": 6
+ },
+ "findings": {
+  "peopleManagement": {
+   "management": {
+    "k": 36,
+    "n": 112,
+    "pct": 32.1,
+    "ci": [
+     24.2,
+     41.3
+    ],
+    "mentions": 36,
+    "companies": 28,
+    "topFiveSharePct": 30.6
+   },
+   "ic": {
+    "k": 10,
+    "n": 374,
+    "pct": 2.7,
+    "ci": [
+     1.5,
+     4.9
+    ],
+    "mentions": 10,
+    "companies": 8,
+    "topFiveSharePct": 70.0
+   },
+   "byLevel": [
+    {
+     "k": 0,
+     "n": 32,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      10.7
+     ],
+     "mentions": 0,
+     "companies": 0,
+     "topFiveSharePct": null,
+     "level": "Junior IC",
+     "track": "IC"
+    },
+    {
+     "k": 5,
+     "n": 179,
+     "pct": 2.8,
+     "ci": [
+      1.2,
+      6.4
+     ],
+     "mentions": 5,
+     "companies": 4,
+     "topFiveSharePct": 100.0,
+     "level": "Mid IC",
+     "track": "IC"
+    },
+    {
+     "k": 5,
+     "n": 133,
+     "pct": 3.8,
+     "ci": [
+      1.6,
+      8.5
+     ],
+     "mentions": 5,
+     "companies": 5,
+     "topFiveSharePct": 100.0,
+     "level": "Senior IC",
+     "track": "IC"
+    },
+    {
+     "k": 0,
+     "n": 30,
+     "pct": 0.0,
+     "ci": [
+      0.0,
+      11.4
+     ],
+     "mentions": 0,
+     "companies": 0,
+     "topFiveSharePct": null,
+     "level": "Staff/Principal (IC)",
+     "track": "IC"
+    },
+    {
+     "k": 11,
+     "n": 27,
+     "pct": 40.7,
+     "ci": [
+      24.5,
+      59.3
+     ],
+     "mentions": 11,
+     "companies": 10,
+     "topFiveSharePct": 54.5,
+     "level": "Manager",
+     "track": "Management"
+    },
+    {
+     "k": 19,
+     "n": 62,
+     "pct": 30.6,
+     "ci": [
+      20.6,
+      43.0
+     ],
+     "mentions": 19,
+     "companies": 16,
+     "topFiveSharePct": 42.1,
+     "level": "Director",
+     "track": "Management"
+    },
+    {
+     "k": 6,
+     "n": 23,
+     "pct": 26.1,
+     "ci": [
+      12.5,
+      46.5
+     ],
+     "mentions": 6,
+     "companies": 5,
+     "topFiveSharePct": 100.0,
+     "level": "Head",
+     "track": "Management"
+    }
+   ],
+   "pVsHalf": 0.000198,
+   "pMgmtVsIC": 0.0,
+   "pManagerVsHead": 0.3724
+  },
+  "aiWorkflow": {
+   "overall": {
+    "k": 150,
+    "n": 492,
+    "pct": 30.5,
+    "ci": [
+     26.6,
+     34.7
+    ],
+    "mentions": 150,
+    "companies": 51,
+    "topFiveSharePct": 54.0
+   },
+   "byLevel": [
+    {
+     "k": 12,
+     "n": 32,
+     "pct": 37.5,
+     "ci": [
+      22.9,
+      54.7
+     ],
+     "mentions": 12,
+     "companies": 8,
+     "topFiveSharePct": 75.0,
+     "level": "Junior IC",
+     "track": "IC"
+    },
+    {
+     "k": 47,
+     "n": 179,
+     "pct": 26.3,
+     "ci": [
+      20.4,
+      33.2
+     ],
+     "mentions": 47,
+     "companies": 28,
+     "topFiveSharePct": 44.7,
+     "level": "Mid IC",
+     "track": "IC"
+    },
+    {
+     "k": 44,
+     "n": 133,
+     "pct": 33.1,
+     "ci": [
+      25.7,
+      41.5
+     ],
+     "mentions": 44,
+     "companies": 22,
+     "topFiveSharePct": 59.1,
+     "level": "Senior IC",
+     "track": "IC"
+    },
+    {
+     "k": 8,
+     "n": 30,
+     "pct": 26.7,
+     "ci": [
+      14.2,
+      44.4
+     ],
+     "mentions": 8,
+     "companies": 6,
+     "topFiveSharePct": 87.5,
+     "level": "Staff/Principal (IC)",
+     "track": "IC"
+    },
+    {
+     "k": 7,
+     "n": 27,
+     "pct": 25.9,
+     "ci": [
+      13.2,
+      44.7
+     ],
+     "mentions": 7,
+     "companies": 6,
+     "topFiveSharePct": 85.7,
+     "level": "Manager",
+     "track": "Management"
+    },
+    {
+     "k": 23,
+     "n": 62,
+     "pct": 37.1,
+     "ci": [
+      26.2,
+      49.5
+     ],
+     "mentions": 23,
+     "companies": 10,
+     "topFiveSharePct": 78.3,
+     "level": "Director",
+     "track": "Management"
+    },
+    {
+     "k": 4,
+     "n": 23,
+     "pct": 17.4,
+     "ci": [
+      7.0,
+      37.1
+     ],
+     "mentions": 4,
+     "companies": 4,
+     "topFiveSharePct": 100.0,
+     "level": "Head",
+     "track": "Management"
+    }
+   ],
+   "homogeneity": {
+    "chi2": 6.27,
+    "df": 6,
+    "p": 0.394
+   },
+   "ic": {
+    "k": 111,
+    "n": 374,
+    "pct": 29.7,
+    "ci": [
+     25.3,
+     34.5
+    ],
+    "mentions": 111,
+    "companies": 42,
+    "topFiveSharePct": 52.3
+   },
+   "management": {
+    "k": 34,
+    "n": 112,
+    "pct": 30.4,
+    "ci": [
+     22.6,
+     39.4
+    ],
+    "mentions": 34,
+    "companies": 17,
+    "topFiveSharePct": 64.7
+   },
+   "pICvsMgmt": 0.9066
+  },
+  "internalDynamics": {
+   "crossFunctional": {
+    "skill": "Cross-functional leadership",
+    "overall": {
+     "k": 301,
+     "n": 492,
+     "pct": 61.2,
+     "ci": [
+      56.8,
+      65.4
+     ],
+     "mentions": 301,
+     "companies": 93,
+     "topFiveSharePct": 22.6
+    },
+    "byLevel": [
+     {
+      "k": 19,
+      "n": 32,
+      "pct": 59.4,
+      "ci": [
+       42.3,
+       74.5
+      ],
+      "mentions": 19,
+      "companies": 18,
+      "topFiveSharePct": 31.6,
+      "level": "Junior IC"
+     },
+     {
+      "k": 101,
+      "n": 179,
+      "pct": 56.4,
+      "ci": [
+       49.1,
+       63.5
+      ],
+      "mentions": 101,
+      "companies": 57,
+      "topFiveSharePct": 20.8,
+      "level": "Mid IC"
+     },
+     {
+      "k": 83,
+      "n": 133,
+      "pct": 62.4,
+      "ci": [
+       53.9,
+       70.2
+      ],
+      "mentions": 83,
+      "companies": 40,
+      "topFiveSharePct": 33.7,
+      "level": "Senior IC"
+     },
+     {
+      "k": 18,
+      "n": 30,
+      "pct": 60.0,
+      "ci": [
+       42.3,
+       75.4
+      ],
+      "mentions": 18,
+      "companies": 15,
+      "topFiveSharePct": 44.4,
+      "level": "Staff/Principal (IC)"
+     },
+     {
+      "k": 17,
+      "n": 27,
+      "pct": 63.0,
+      "ci": [
+       44.2,
+       78.5
+      ],
+      "mentions": 17,
+      "companies": 13,
+      "topFiveSharePct": 52.9,
+      "level": "Manager"
+     },
+     {
+      "k": 42,
+      "n": 62,
+      "pct": 67.7,
+      "ci": [
+       55.4,
+       78.0
+      ],
+      "mentions": 42,
+      "companies": 26,
+      "topFiveSharePct": 40.5,
+      "level": "Director"
+     },
+     {
+      "k": 15,
+      "n": 23,
+      "pct": 65.2,
+      "ci": [
+       44.9,
+       81.2
+      ],
+      "mentions": 15,
+      "companies": 12,
+      "topFiveSharePct": 53.3,
+      "level": "Head"
+     }
+    ],
+    "levelHomogeneity": {
+     "chi2": 3.11,
+     "df": 6,
+     "p": 0.7953
+    },
+    "byFunction": [
+     {
+      "k": 63,
+      "n": 103,
+      "pct": 61.2,
+      "ci": [
+       51.5,
+       70.0
+      ],
+      "mentions": 63,
+      "companies": 39,
+      "topFiveSharePct": 27.0,
+      "function": "Demand Gen/Growth"
+     },
+     {
+      "k": 53,
+      "n": 89,
+      "pct": 59.6,
+      "ci": [
+       49.2,
+       69.1
+      ],
+      "mentions": 53,
+      "companies": 37,
+      "topFiveSharePct": 28.3,
+      "function": "Product Marketing"
+     },
+     {
+      "k": 35,
+      "n": 78,
+      "pct": 44.9,
+      "ci": [
+       34.3,
+       55.9
+      ],
+      "mentions": 35,
+      "companies": 26,
+      "topFiveSharePct": 37.1,
+      "function": "Content/Brand/Creative"
+     },
+     {
+      "k": 46,
+      "n": 71,
+      "pct": 64.8,
+      "ci": [
+       53.2,
+       74.9
+      ],
+      "mentions": 46,
+      "companies": 31,
+      "topFiveSharePct": 32.6,
+      "function": "Events/Field"
+     },
+     {
+      "k": 21,
+      "n": 37,
+      "pct": 56.8,
+      "ci": [
+       40.9,
+       71.3
+      ],
+      "mentions": 21,
+      "companies": 17,
+      "topFiveSharePct": 42.9,
+      "function": "Comms/PR"
+     },
+     {
+      "k": 19,
+      "n": 29,
+      "pct": 65.5,
+      "ci": [
+       47.3,
+       80.1
+      ],
+      "mentions": 19,
+      "companies": 17,
+      "topFiveSharePct": 36.8,
+      "function": "Marketing Ops/Analytics"
+     },
+     {
+      "k": 20,
+      "n": 29,
+      "pct": 69.0,
+      "ci": [
+       50.8,
+       82.7
+      ],
+      "mentions": 20,
+      "companies": 15,
+      "topFiveSharePct": 50.0,
+      "function": "Partner/Channel"
+     },
+     {
+      "k": 20,
+      "n": 26,
+      "pct": 76.9,
+      "ci": [
+       57.9,
+       89.0
+      ],
+      "mentions": 20,
+      "companies": 19,
+      "topFiveSharePct": 30.0,
+      "function": "Web/Digital"
+     },
+     {
+      "k": 17,
+      "n": 20,
+      "pct": 85.0,
+      "ci": [
+       64.0,
+       94.8
+      ],
+      "mentions": 17,
+      "companies": 15,
+      "topFiveSharePct": 41.2,
+      "function": "Lifecycle/Customer Mktg"
+     }
+    ],
+    "functionHomogeneity": {
+     "chi2": 17.95,
+     "df": 8,
+     "p": 0.0216
+    },
+    "tracks": {
+     "icTrack": {
+      "chi2": 1.14,
+      "df": 3,
+      "p": 0.7668
+     },
+     "managementTrack": {
+      "chi2": 0.2,
+      "df": 2,
+      "p": 0.9044
+     },
+     "pooledIC": {
+      "k": 221,
+      "n": 374,
+      "pct": 59.1,
+      "ci": [
+       54.0,
+       64.0
+      ],
+      "mentions": 221,
+      "companies": 81,
+      "topFiveSharePct": 21.7
+     },
+     "pooledManagement": {
+      "k": 74,
+      "n": 112,
+      "pct": 66.1,
+      "ci": [
+       56.9,
+       74.2
+      ],
+      "mentions": 74,
+      "companies": 43,
+      "topFiveSharePct": 28.4
+     },
+     "pICvsManagement": 0.225,
+     "pManagerVsHead": 1.0,
+     "pDirectorVsHead": 1.0
+    }
+   },
+   "stakeholder": {
+    "skill": "Stakeholder management",
+    "overall": {
+     "k": 226,
+     "n": 492,
+     "pct": 45.9,
+     "ci": [
+      41.6,
+      50.4
+     ],
+     "mentions": 226,
+     "companies": 82,
+     "topFiveSharePct": 22.1
+    },
+    "byLevel": [
+     {
+      "k": 9,
+      "n": 32,
+      "pct": 28.1,
+      "ci": [
+       15.6,
+       45.4
+      ],
+      "mentions": 9,
+      "companies": 9,
+      "topFiveSharePct": 55.6,
+      "level": "Junior IC"
+     },
+     {
+      "k": 70,
+      "n": 179,
+      "pct": 39.1,
+      "ci": [
+       32.3,
+       46.4
+      ],
+      "mentions": 70,
+      "companies": 53,
+      "topFiveSharePct": 21.4,
+      "level": "Mid IC"
+     },
+     {
+      "k": 70,
+      "n": 133,
+      "pct": 52.6,
+      "ci": [
+       44.2,
+       60.9
+      ],
+      "mentions": 70,
+      "companies": 34,
+      "topFiveSharePct": 32.9,
+      "level": "Senior IC"
+     },
+     {
+      "k": 13,
+      "n": 30,
+      "pct": 43.3,
+      "ci": [
+       27.4,
+       60.8
+      ],
+      "mentions": 13,
+      "companies": 12,
+      "topFiveSharePct": 46.2,
+      "level": "Staff/Principal (IC)"
+     },
+     {
+      "k": 17,
+      "n": 27,
+      "pct": 63.0,
+      "ci": [
+       44.2,
+       78.5
+      ],
+      "mentions": 17,
+      "companies": 15,
+      "topFiveSharePct": 41.2,
+      "level": "Manager"
+     },
+     {
+      "k": 38,
+      "n": 62,
+      "pct": 61.3,
+      "ci": [
+       48.8,
+       72.4
+      ],
+      "mentions": 38,
+      "companies": 24,
+      "topFiveSharePct": 44.7,
+      "level": "Director"
+     },
+     {
+      "k": 9,
+      "n": 23,
+      "pct": 39.1,
+      "ci": [
+       22.2,
+       59.2
+      ],
+      "mentions": 9,
+      "companies": 9,
+      "topFiveSharePct": 55.6,
+      "level": "Head"
+     }
+    ],
+    "levelHomogeneity": {
+     "chi2": 19.3,
+     "df": 6,
+     "p": 0.0037
+    },
+    "byFunction": [
+     {
+      "k": 44,
+      "n": 103,
+      "pct": 42.7,
+      "ci": [
+       33.6,
+       52.4
+      ],
+      "mentions": 44,
+      "companies": 32,
+      "topFiveSharePct": 27.3,
+      "function": "Demand Gen/Growth"
+     },
+     {
+      "k": 34,
+      "n": 89,
+      "pct": 38.2,
+      "ci": [
+       28.8,
+       48.6
+      ],
+      "mentions": 34,
+      "companies": 23,
+      "topFiveSharePct": 35.3,
+      "function": "Product Marketing"
+     },
+     {
+      "k": 30,
+      "n": 78,
+      "pct": 38.5,
+      "ci": [
+       28.4,
+       49.6
+      ],
+      "mentions": 30,
+      "companies": 23,
+      "topFiveSharePct": 40.0,
+      "function": "Content/Brand/Creative"
+     },
+     {
+      "k": 39,
+      "n": 71,
+      "pct": 54.9,
+      "ci": [
+       43.4,
+       66.0
+      ],
+      "mentions": 39,
+      "companies": 25,
+      "topFiveSharePct": 43.6,
+      "function": "Events/Field"
+     },
+     {
+      "k": 13,
+      "n": 37,
+      "pct": 35.1,
+      "ci": [
+       21.8,
+       51.2
+      ],
+      "mentions": 13,
+      "companies": 10,
+      "topFiveSharePct": 61.5,
+      "function": "Comms/PR"
+     },
+     {
+      "k": 20,
+      "n": 29,
+      "pct": 69.0,
+      "ci": [
+       50.8,
+       82.7
+      ],
+      "mentions": 20,
+      "companies": 14,
+      "topFiveSharePct": 55.0,
+      "function": "Marketing Ops/Analytics"
+     },
+     {
+      "k": 21,
+      "n": 29,
+      "pct": 72.4,
+      "ci": [
+       54.3,
+       85.3
+      ],
+      "mentions": 21,
+      "companies": 16,
+      "topFiveSharePct": 47.6,
+      "function": "Partner/Channel"
+     },
+     {
+      "k": 12,
+      "n": 26,
+      "pct": 46.2,
+      "ci": [
+       28.8,
+       64.5
+      ],
+      "mentions": 12,
+      "companies": 11,
+      "topFiveSharePct": 50.0,
+      "function": "Web/Digital"
+     },
+     {
+      "k": 8,
+      "n": 20,
+      "pct": 40.0,
+      "ci": [
+       21.9,
+       61.3
+      ],
+      "mentions": 8,
+      "companies": 8,
+      "topFiveSharePct": 62.5,
+      "function": "Lifecycle/Customer Mktg"
+     }
+    ],
+    "functionHomogeneity": {
+     "chi2": 23.05,
+     "df": 8,
+     "p": 0.0033
+    },
+    "tracks": {
+     "icTrack": {
+      "chi2": 9.0,
+      "df": 3,
+      "p": 0.0293
+     },
+     "managementTrack": {
+      "chi2": 3.86,
+      "df": 2,
+      "p": 0.1454
+     },
+     "pooledIC": {
+      "k": 162,
+      "n": 374,
+      "pct": 43.3,
+      "ci": [
+       38.4,
+       48.4
+      ],
+      "mentions": 162,
+      "companies": 68,
+      "topFiveSharePct": 22.8
+     },
+     "pooledManagement": {
+      "k": 64,
+      "n": 112,
+      "pct": 57.1,
+      "ci": [
+       47.9,
+       65.9
+      ],
+      "mentions": 64,
+      "companies": 40,
+      "topFiveSharePct": 31.2
+     },
+     "pICvsManagement": 0.0128,
+     "pManagerVsHead": 0.1551,
+     "pDirectorVsHead": 0.0874
+    }
+   },
+   "rankByFunction": {
+    "cells": 9,
+    "withInternalInTopTwo": 8
+   },
+   "rankByLevel": {
+    "cells": 7,
+    "withInternalInTopTwo": 7
+   },
+   "topSkillsByFunction": {
+    "Demand Gen/Growth": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 63,
+      "pct": 61.2,
+      "internal": true
+     },
+     {
+      "name": "Demand generation",
+      "n": 51,
+      "pct": 49.5,
+      "internal": false
+     },
+     {
+      "name": "Messaging",
+      "n": 45,
+      "pct": 43.7,
+      "internal": false
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 44,
+      "pct": 42.7,
+      "internal": true
+     }
+    ],
+    "Product Marketing": [
+     {
+      "name": "Messaging",
+      "n": 81,
+      "pct": 91.0,
+      "internal": false
+     },
+     {
+      "name": "Positioning",
+      "n": 77,
+      "pct": 86.5,
+      "internal": false
+     },
+     {
+      "name": "Cross-functional leadership",
+      "n": 53,
+      "pct": 59.6,
+      "internal": true
+     },
+     {
+      "name": "Product launch",
+      "n": 45,
+      "pct": 50.6,
+      "internal": false
+     }
+    ],
+    "Content/Brand/Creative": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 35,
+      "pct": 44.9,
+      "internal": true
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 30,
+      "pct": 38.5,
+      "internal": true
+     },
+     {
+      "name": "Storytelling",
+      "n": 27,
+      "pct": 34.6,
+      "internal": false
+     },
+     {
+      "name": "AI workflow automation",
+      "n": 22,
+      "pct": 28.2,
+      "internal": false
+     }
+    ],
+    "Events/Field": [
+     {
+      "name": "Event management",
+      "n": 66,
+      "pct": 93.0,
+      "internal": false
+     },
+     {
+      "name": "Cross-functional leadership",
+      "n": 46,
+      "pct": 64.8,
+      "internal": true
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 39,
+      "pct": 54.9,
+      "internal": true
+     },
+     {
+      "name": "Demand generation",
+      "n": 37,
+      "pct": 52.1,
+      "internal": false
+     }
+    ],
+    "Comms/PR": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 21,
+      "pct": 56.8,
+      "internal": true
+     },
+     {
+      "name": "AI workflow automation",
+      "n": 18,
+      "pct": 48.6,
+      "internal": false
+     },
+     {
+      "name": "Messaging",
+      "n": 16,
+      "pct": 43.2,
+      "internal": false
+     },
+     {
+      "name": "Public relations",
+      "n": 16,
+      "pct": 43.2,
+      "internal": false
+     }
+    ],
+    "Marketing Ops/Analytics": [
+     {
+      "name": "Stakeholder management",
+      "n": 20,
+      "pct": 69.0,
+      "internal": true
+     },
+     {
+      "name": "Cross-functional leadership",
+      "n": 19,
+      "pct": 65.5,
+      "internal": true
+     },
+     {
+      "name": "Data visualisation",
+      "n": 14,
+      "pct": 48.3,
+      "internal": false
+     },
+     {
+      "name": "AI workflow automation",
+      "n": 12,
+      "pct": 41.4,
+      "internal": false
+     }
+    ],
+    "Partner/Channel": [
+     {
+      "name": "Stakeholder management",
+      "n": 21,
+      "pct": 72.4,
+      "internal": true
+     },
+     {
+      "name": "Cross-functional leadership",
+      "n": 20,
+      "pct": 69.0,
+      "internal": true
+     },
+     {
+      "name": "Partner marketing",
+      "n": 19,
+      "pct": 65.5,
+      "internal": false
+     },
+     {
+      "name": "Demand generation",
+      "n": 9,
+      "pct": 31.0,
+      "internal": false
+     }
+    ],
+    "Web/Digital": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 20,
+      "pct": 76.9,
+      "internal": true
+     },
+     {
+      "name": "SEO",
+      "n": 18,
+      "pct": 69.2,
+      "internal": false
+     },
+     {
+      "name": "AEO / GEO",
+      "n": 14,
+      "pct": 53.8,
+      "internal": false
+     },
+     {
+      "name": "Generative AI",
+      "n": 12,
+      "pct": 46.2,
+      "internal": false
+     }
+    ],
+    "Lifecycle/Customer Mktg": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 17,
+      "pct": 85.0,
+      "internal": true
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 8,
+      "pct": 40.0,
+      "internal": true
+     },
+     {
+      "name": "Segmentation",
+      "n": 7,
+      "pct": 35.0,
+      "internal": false
+     },
+     {
+      "name": "Messaging",
+      "n": 6,
+      "pct": 30.0,
+      "internal": false
+     }
+    ]
+   },
+   "topSkillsByLevel": {
+    "Junior IC": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 19,
+      "pct": 59.4,
+      "internal": true
+     },
+     {
+      "name": "Project management",
+      "n": 14,
+      "pct": 43.8,
+      "internal": false
+     },
+     {
+      "name": "AI workflow automation",
+      "n": 12,
+      "pct": 37.5,
+      "internal": false
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 9,
+      "pct": 28.1,
+      "internal": true
+     }
+    ],
+    "Mid IC": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 101,
+      "pct": 56.4,
+      "internal": true
+     },
+     {
+      "name": "Messaging",
+      "n": 73,
+      "pct": 40.8,
+      "internal": false
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 70,
+      "pct": 39.1,
+      "internal": true
+     },
+     {
+      "name": "Demand generation",
+      "n": 52,
+      "pct": 29.1,
+      "internal": false
+     }
+    ],
+    "Senior IC": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 83,
+      "pct": 62.4,
+      "internal": true
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 70,
+      "pct": 52.6,
+      "internal": true
+     },
+     {
+      "name": "Messaging",
+      "n": 67,
+      "pct": 50.4,
+      "internal": false
+     },
+     {
+      "name": "Demand generation",
+      "n": 48,
+      "pct": 36.1,
+      "internal": false
+     }
+    ],
+    "Staff/Principal (IC)": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 18,
+      "pct": 60.0,
+      "internal": true
+     },
+     {
+      "name": "Positioning",
+      "n": 17,
+      "pct": 56.7,
+      "internal": false
+     },
+     {
+      "name": "Messaging",
+      "n": 17,
+      "pct": 56.7,
+      "internal": false
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 13,
+      "pct": 43.3,
+      "internal": true
+     }
+    ],
+    "Manager": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 17,
+      "pct": 63.0,
+      "internal": true
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 17,
+      "pct": 63.0,
+      "internal": true
+     },
+     {
+      "name": "Demand generation",
+      "n": 11,
+      "pct": 40.7,
+      "internal": false
+     },
+     {
+      "name": "People management",
+      "n": 11,
+      "pct": 40.7,
+      "internal": false
+     }
+    ],
+    "Director": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 42,
+      "pct": 67.7,
+      "internal": true
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 38,
+      "pct": 61.3,
+      "internal": true
+     },
+     {
+      "name": "AI workflow automation",
+      "n": 23,
+      "pct": 37.1,
+      "internal": false
+     },
+     {
+      "name": "Messaging",
+      "n": 21,
+      "pct": 33.9,
+      "internal": false
+     }
+    ],
+    "Head": [
+     {
+      "name": "Cross-functional leadership",
+      "n": 15,
+      "pct": 65.2,
+      "internal": true
+     },
+     {
+      "name": "Demand generation",
+      "n": 9,
+      "pct": 39.1,
+      "internal": false
+     },
+     {
+      "name": "Stakeholder management",
+      "n": 9,
+      "pct": 39.1,
+      "internal": true
+     },
+     {
+      "name": "Product launch",
+      "n": 6,
+      "pct": 26.1,
+      "internal": false
+     }
+    ]
+   }
+  },
+  "salesforceReach": {
+   "overall": {
+    "k": 113,
+    "n": 492,
+    "pct": 23.0,
+    "ci": [
+     19.5,
+     26.9
+    ],
+    "mentions": 113,
+    "companies": 56,
+    "topFiveSharePct": 25.7
+   },
+   "amongToolNamers": {
+    "k": 113,
+    "n": 268,
+    "pct": 42.2,
+    "ci": [
+     36.4,
+     48.1
+    ],
+    "mentions": 113,
+    "companies": 56,
+    "topFiveSharePct": 25.7
+   },
+   "byFunction": [
+    {
+     "k": 34,
+     "n": 103,
+     "pct": 33.0,
+     "ci": [
+      24.7,
+      42.6
+     ],
+     "mentions": 34,
+     "companies": 27,
+     "topFiveSharePct": 32.4,
+     "function": "Demand Gen/Growth"
+    },
+    {
+     "k": 4,
+     "n": 89,
+     "pct": 4.5,
+     "ci": [
+      1.8,
+      11.0
+     ],
+     "mentions": 4,
+     "companies": 3,
+     "topFiveSharePct": 100.0,
+     "function": "Product Marketing"
+    },
+    {
+     "k": 1,
+     "n": 78,
+     "pct": 1.3,
+     "ci": [
+      0.2,
+      6.9
+     ],
+     "mentions": 1,
+     "companies": 1,
+     "topFiveSharePct": 100.0,
+     "function": "Content/Brand/Creative"
+    },
+    {
+     "k": 40,
+     "n": 71,
+     "pct": 56.3,
+     "ci": [
+      44.8,
+      67.3
+     ],
+     "mentions": 40,
+     "companies": 26,
+     "topFiveSharePct": 42.5,
+     "function": "Events/Field"
+    },
+    {
+     "k": 1,
+     "n": 37,
+     "pct": 2.7,
+     "ci": [
+      0.5,
+      13.8
+     ],
+     "mentions": 1,
+     "companies": 1,
+     "topFiveSharePct": 100.0,
+     "function": "Comms/PR"
+    },
+    {
+     "k": 18,
+     "n": 29,
+     "pct": 62.1,
+     "ci": [
+      44.0,
+      77.3
+     ],
+     "mentions": 18,
+     "companies": 14,
+     "topFiveSharePct": 50.0,
+     "function": "Marketing Ops/Analytics"
+    },
+    {
+     "k": 5,
+     "n": 29,
+     "pct": 17.2,
+     "ci": [
+      7.6,
+      34.5
+     ],
+     "mentions": 5,
+     "companies": 5,
+     "topFiveSharePct": 100.0,
+     "function": "Partner/Channel"
+    },
+    {
+     "k": 4,
+     "n": 26,
+     "pct": 15.4,
+     "ci": [
+      6.1,
+      33.5
+     ],
+     "mentions": 4,
+     "companies": 4,
+     "topFiveSharePct": 100.0,
+     "function": "Web/Digital"
+    },
+    {
+     "k": 6,
+     "n": 20,
+     "pct": 30.0,
+     "ci": [
+      14.5,
+      51.9
+     ],
+     "mentions": 6,
+     "companies": 6,
+     "topFiveSharePct": 83.3,
+     "function": "Lifecycle/Customer Mktg"
+    }
+   ],
+   "pipelineVsBrand": {
+    "pipelineFunctions": [
+     "Marketing Ops/Analytics",
+     "Events/Field",
+     "Demand Gen/Growth",
+     "Lifecycle/Customer Mktg"
+    ],
+    "brandFunctions": [
+     "Content/Brand/Creative",
+     "Comms/PR",
+     "Product Marketing"
+    ],
+    "pipeline": {
+     "k": 98,
+     "n": 223,
+     "pct": 43.9,
+     "ci": [
+      37.6,
+      50.5
+     ],
+     "mentions": 98,
+     "companies": 51,
+     "topFiveSharePct": 26.5
+    },
+    "brand": {
+     "k": 6,
+     "n": 204,
+     "pct": 2.9,
+     "ci": [
+      1.4,
+      6.3
+     ],
+     "mentions": 6,
+     "companies": 5,
+     "topFiveSharePct": 100.0
+    },
+    "p": 4.150223651516314e-26
+   },
+   "platformNameSpread": {
+    "postingsNamingAPlatform": 102,
+    "mentions": 122,
+    "byName": [
+     {
+      "name": "Marketo",
+      "n": 55,
+      "shareOfLayerPct": 45.1
+     },
+     {
+      "name": "HubSpot",
+      "n": 45,
+      "shareOfLayerPct": 36.9
+     },
+     {
+      "name": "Pardot",
+      "n": 21,
+      "shareOfLayerPct": 17.2
+     },
+     {
+      "name": "Eloqua",
+      "n": 1,
+      "shareOfLayerPct": 0.8
+     }
+    ]
+   },
+   "byLevelIsArtefact": {
+    "note": "Senior postings name fewer tools of any kind, so the raw by-level series is a verbosity artefact. Conditioned on postings naming at least one tool, the rate is flat. Do not publish the raw series.",
+    "namesAnyToolByLevel": [
+     {
+      "k": 23,
+      "n": 32,
+      "pct": 71.9,
+      "ci": [
+       54.6,
+       84.4
+      ],
+      "mentions": 23,
+      "companies": 21,
+      "topFiveSharePct": 30.4,
+      "level": "Junior IC"
+     },
+     {
+      "k": 104,
+      "n": 179,
+      "pct": 58.1,
+      "ci": [
+       50.8,
+       65.1
+      ],
+      "mentions": 104,
+      "companies": 62,
+      "topFiveSharePct": 22.1,
+      "level": "Mid IC"
+     },
+     {
+      "k": 78,
+      "n": 133,
+      "pct": 58.6,
+      "ci": [
+       50.1,
+       66.7
+      ],
+      "mentions": 78,
+      "companies": 45,
+      "topFiveSharePct": 28.2,
+      "level": "Senior IC"
+     },
+     {
+      "k": 12,
+      "n": 30,
+      "pct": 40.0,
+      "ci": [
+       24.6,
+       57.7
+      ],
+      "mentions": 12,
+      "companies": 9,
+      "topFiveSharePct": 66.7,
+      "level": "Staff/Principal (IC)"
+     },
+     {
+      "k": 21,
+      "n": 27,
+      "pct": 77.8,
+      "ci": [
+       59.2,
+       89.4
+      ],
+      "mentions": 21,
+      "companies": 15,
+      "topFiveSharePct": 47.6,
+      "level": "Manager"
+     },
+     {
+      "k": 21,
+      "n": 62,
+      "pct": 33.9,
+      "ci": [
+       23.3,
+       46.3
+      ],
+      "mentions": 21,
+      "companies": 12,
+      "topFiveSharePct": 66.7,
+      "level": "Director"
+     },
+     {
+      "k": 6,
+      "n": 23,
+      "pct": 26.1,
+      "ci": [
+       12.5,
+       46.5
+      ],
+      "mentions": 6,
+      "companies": 6,
+      "topFiveSharePct": 83.3,
+      "level": "Head"
+     }
+    ],
+    "conditionedByLevel": [
+     {
+      "k": 12,
+      "n": 23,
+      "pct": 52.2,
+      "ci": [
+       33.0,
+       70.8
+      ],
+      "mentions": 12,
+      "companies": 11,
+      "topFiveSharePct": 50.0
+     },
+     {
+      "k": 42,
+      "n": 104,
+      "pct": 40.4,
+      "ci": [
+       31.5,
+       50.0
+      ],
+      "mentions": 42,
+      "companies": 30,
+      "topFiveSharePct": 33.3
+     },
+     {
+      "k": 35,
+      "n": 78,
+      "pct": 44.9,
+      "ci": [
+       34.3,
+       55.9
+      ],
+      "mentions": 35,
+      "companies": 25,
+      "topFiveSharePct": 34.3
+     },
+     {
+      "k": 12,
+      "n": 21,
+      "pct": 57.1,
+      "ci": [
+       36.5,
+       75.5
+      ],
+      "mentions": 12,
+      "companies": 11,
+      "topFiveSharePct": 50.0
+     },
+     {
+      "k": 7,
+      "n": 21,
+      "pct": 33.3,
+      "ci": [
+       17.2,
+       54.6
+      ],
+      "mentions": 7,
+      "companies": 4,
+      "topFiveSharePct": 100.0
+     }
+    ],
+    "conditionedHomogeneity": {
+     "chi2": 3.64,
+     "df": 4,
+     "p": 0.4571
+    }
+   }
+  }
+ },
+ "tools": [
+  {
+   "name": "Salesforce",
+   "n": 113,
+   "pct": 23.0,
+   "category": "Marketing automation & CRM"
+  },
+  {
+   "name": "Claude / Anthropic",
+   "n": 57,
+   "pct": 11.6,
+   "category": "AI & generative tooling"
+  },
+  {
+   "name": "Marketo",
+   "n": 55,
+   "pct": 11.2,
+   "category": "Marketing automation & CRM"
+  },
+  {
+   "name": "ChatGPT / OpenAI",
+   "n": 47,
+   "pct": 9.6,
+   "category": "AI & generative tooling"
+  },
+  {
+   "name": "HubSpot",
+   "n": 45,
+   "pct": 9.1,
+   "category": "Marketing automation & CRM"
+  },
+  {
+   "name": "Figma",
+   "n": 41,
+   "pct": 8.3,
+   "category": "Design & creative"
+  },
+  {
+   "name": "Notion",
+   "n": 25,
+   "pct": 5.1,
+   "category": "Project & workflow"
+  },
+  {
+   "name": "Tableau",
+   "n": 22,
+   "pct": 4.5,
+   "category": "Analytics & BI"
+  },
+  {
+   "name": "Clay",
+   "n": 21,
+   "pct": 4.3,
+   "category": "ABM & intent data"
+  },
+  {
+   "name": "Pardot",
+   "n": 21,
+   "pct": 4.3,
+   "category": "Marketing automation & CRM"
+  },
+  {
+   "name": "Google Analytics",
+   "n": 19,
+   "pct": 3.9,
+   "category": "Analytics & BI"
+  },
+  {
+   "name": "6sense",
+   "n": 18,
+   "pct": 3.7,
+   "category": "ABM & intent data"
+  },
+  {
+   "name": "Adobe Creative Suite",
+   "n": 17,
+   "pct": 3.5,
+   "category": "Design & creative"
+  },
+  {
+   "name": "Snowflake",
+   "n": 17,
+   "pct": 3.5,
+   "category": "CDP & data infrastructure"
+  },
+  {
+   "name": "Demandbase",
+   "n": 16,
+   "pct": 3.3,
+   "category": "ABM & intent data"
+  },
+  {
+   "name": "Canva",
+   "n": 16,
+   "pct": 3.3,
+   "category": "Design & creative"
+  },
+  {
+   "name": "Perplexity",
+   "n": 15,
+   "pct": 3.0,
+   "category": "AI & generative tooling"
+  },
+  {
+   "name": "Slack",
+   "n": 15,
+   "pct": 3.0,
+   "category": "Project & workflow"
+  },
+  {
+   "name": "Databricks",
+   "n": 14,
+   "pct": 2.8,
+   "category": "CDP & data infrastructure"
+  },
+  {
+   "name": "Looker",
+   "n": 13,
+   "pct": 2.6,
+   "category": "Analytics & BI"
+  },
+  {
+   "name": "Gemini",
+   "n": 12,
+   "pct": 2.4,
+   "category": "AI & generative tooling"
+  },
+  {
+   "name": "Google Ads",
+   "n": 11,
+   "pct": 2.2,
+   "category": "Paid media"
+  },
+  {
+   "name": "Asana",
+   "n": 10,
+   "pct": 2.0,
+   "category": "Project & workflow"
+  },
+  {
+   "name": "Monday.com",
+   "n": 10,
+   "pct": 2.0,
+   "category": "Project & workflow"
+  },
+  {
+   "name": "ZoomInfo",
+   "n": 9,
+   "pct": 1.8,
+   "category": "ABM & intent data"
+  }
+ ],
+ "toolCategories": [
+  {
+   "key": "automation",
+   "label": "Marketing automation & CRM",
+   "n": 137,
+   "pct": 27.8
+  },
+  {
+   "key": "ai",
+   "label": "AI & generative tooling",
+   "n": 88,
+   "pct": 17.9
+  },
+  {
+   "key": "pm",
+   "label": "Project & workflow",
+   "n": 64,
+   "pct": 13.0
+  },
+  {
+   "key": "analytics",
+   "label": "Analytics & BI",
+   "n": 53,
+   "pct": 10.8
+  },
+  {
+   "key": "design",
+   "label": "Design & creative",
+   "n": 47,
+   "pct": 9.6
+  },
+  {
+   "key": "abm",
+   "label": "ABM & intent data",
+   "n": 44,
+   "pct": 8.9
+  },
+  {
+   "key": "cdp",
+   "label": "CDP & data infrastructure",
+   "n": 43,
+   "pct": 8.7
+  },
+  {
+   "key": "ads",
+   "label": "Paid media",
+   "n": 15,
+   "pct": 3.0
+  },
+  {
+   "key": "cms",
+   "label": "Web & CMS",
+   "n": 14,
+   "pct": 2.8
+  },
+  {
+   "key": "sales",
+   "label": "Sales engagement & revenue intel",
+   "n": 12,
+   "pct": 2.4
+  },
+  {
+   "key": "seo",
+   "label": "SEO & content optimization",
+   "n": 9,
+   "pct": 1.8
+  },
+  {
+   "key": "events",
+   "label": "Events & webinars",
+   "n": 9,
+   "pct": 1.8
+  },
+  {
+   "key": "lifecycle",
+   "label": "Lifecycle & customer engagement",
+   "n": 7,
+   "pct": 1.4
+  },
+  {
+   "key": "social",
+   "label": "Social media management",
+   "n": 5,
+   "pct": 1.0
+  },
+  {
+   "key": "cro",
+   "label": "Testing & personalization",
+   "n": 4,
+   "pct": 0.8
+  },
+  {
+   "key": "video",
+   "label": "Video",
+   "n": 2,
+   "pct": 0.4
+  }
+ ],
+ "skills": [
+  {
+   "name": "Cross-functional leadership",
+   "n": 301,
+   "pct": 61.2
+  },
+  {
+   "name": "Stakeholder management",
+   "n": 226,
+   "pct": 45.9
+  },
+  {
+   "name": "Messaging",
+   "n": 202,
+   "pct": 41.1
+  },
+  {
+   "name": "Demand generation",
+   "n": 161,
+   "pct": 32.7
+  },
+  {
+   "name": "AI workflow automation",
+   "n": 150,
+   "pct": 30.5
+  },
+  {
+   "name": "Positioning",
+   "n": 135,
+   "pct": 27.4
+  },
+  {
+   "name": "Event management",
+   "n": 121,
+   "pct": 24.6
+  },
+  {
+   "name": "Project management",
+   "n": 98,
+   "pct": 19.9
+  },
+  {
+   "name": "Storytelling",
+   "n": 95,
+   "pct": 19.3
+  },
+  {
+   "name": "Product launch",
+   "n": 90,
+   "pct": 18.3
+  },
+  {
+   "name": "ABM",
+   "n": 76,
+   "pct": 15.4
+  },
+  {
+   "name": "Partner marketing",
+   "n": 73,
+   "pct": 14.8
+  },
+  {
+   "name": "Sales enablement",
+   "n": 69,
+   "pct": 14.0
+  },
+  {
+   "name": "Experimentation",
+   "n": 62,
+   "pct": 12.6
+  },
+  {
+   "name": "Data visualisation",
+   "n": 56,
+   "pct": 11.4
+  },
+  {
+   "name": "People management",
+   "n": 46,
+   "pct": 9.3
+  },
+  {
+   "name": "Marketing automation",
+   "n": 45,
+   "pct": 9.1
+  },
+  {
+   "name": "Segmentation",
+   "n": 45,
+   "pct": 9.1
+  },
+  {
+   "name": "Generative AI",
+   "n": 42,
+   "pct": 8.5
+  },
+  {
+   "name": "SEO",
+   "n": 41,
+   "pct": 8.3
+  },
+  {
+   "name": "Public relations",
+   "n": 37,
+   "pct": 7.5
+  },
+  {
+   "name": "Competitive intelligence",
+   "n": 37,
+   "pct": 7.5
+  },
+  {
+   "name": "Localisation",
+   "n": 36,
+   "pct": 7.3
+  },
+  {
+   "name": "Budget management",
+   "n": 36,
+   "pct": 7.3
+  },
+  {
+   "name": "Content strategy",
+   "n": 35,
+   "pct": 7.1
+  }
+ ],
+ "byFunction": {
+  "Content/Brand/Creative": {
+   "postings": 78,
+   "companies": 54,
+   "tools": [
+    {
+     "name": "Figma",
+     "n": 29,
+     "pct": 37.2
+    },
+    {
+     "name": "Adobe Creative Suite",
+     "n": 17,
+     "pct": 21.8
+    },
+    {
+     "name": "Canva",
+     "n": 9,
+     "pct": 11.5
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 8,
+     "pct": 10.3
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 7,
+     "pct": 9.0
+    },
+    {
+     "name": "Notion",
+     "n": 5,
+     "pct": 6.4
+    },
+    {
+     "name": "Sprout Social",
+     "n": 4,
+     "pct": 5.1
+    },
+    {
+     "name": "Wrike",
+     "n": 4,
+     "pct": 5.1
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 35,
+     "pct": 44.9
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 30,
+     "pct": 38.5
+    },
+    {
+     "name": "Storytelling",
+     "n": 27,
+     "pct": 34.6
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 22,
+     "pct": 28.2
+    },
+    {
+     "name": "Product launch",
+     "n": 21,
+     "pct": 26.9
+    },
+    {
+     "name": "Messaging",
+     "n": 18,
+     "pct": 23.1
+    },
+    {
+     "name": "Content strategy",
+     "n": 16,
+     "pct": 20.5
+    },
+    {
+     "name": "Video production",
+     "n": 14,
+     "pct": 17.9
+    }
+   ]
+  },
+  "Events/Field": {
+   "postings": 71,
+   "companies": 42,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 40,
+     "pct": 56.3
+    },
+    {
+     "name": "Marketo",
+     "n": 17,
+     "pct": 23.9
+    },
+    {
+     "name": "HubSpot",
+     "n": 14,
+     "pct": 19.7
+    },
+    {
+     "name": "Pardot",
+     "n": 13,
+     "pct": 18.3
+    },
+    {
+     "name": "Notion",
+     "n": 6,
+     "pct": 8.5
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 5,
+     "pct": 7.0
+    },
+    {
+     "name": "Tableau",
+     "n": 5,
+     "pct": 7.0
+    },
+    {
+     "name": "6sense",
+     "n": 4,
+     "pct": 5.6
+    }
+   ],
+   "skills": [
+    {
+     "name": "Event management",
+     "n": 66,
+     "pct": 93.0
+    },
+    {
+     "name": "Cross-functional leadership",
+     "n": 46,
+     "pct": 64.8
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 39,
+     "pct": 54.9
+    },
+    {
+     "name": "Demand generation",
+     "n": 37,
+     "pct": 52.1
+    },
+    {
+     "name": "Project management",
+     "n": 36,
+     "pct": 50.7
+    },
+    {
+     "name": "ABM",
+     "n": 27,
+     "pct": 38.0
+    },
+    {
+     "name": "Messaging",
+     "n": 24,
+     "pct": 33.8
+    },
+    {
+     "name": "Budget management",
+     "n": 21,
+     "pct": 29.6
+    }
+   ]
+  },
+  "Marketing Ops/Analytics": {
+   "postings": 29,
+   "companies": 22,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 18,
+     "pct": 62.1
+    },
+    {
+     "name": "Marketo",
+     "n": 15,
+     "pct": 51.7
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 9,
+     "pct": 31.0
+    },
+    {
+     "name": "Looker",
+     "n": 6,
+     "pct": 20.7
+    },
+    {
+     "name": "LeanData",
+     "n": 6,
+     "pct": 20.7
+    },
+    {
+     "name": "Clay",
+     "n": 5,
+     "pct": 17.2
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 5,
+     "pct": 17.2
+    },
+    {
+     "name": "Tableau",
+     "n": 5,
+     "pct": 17.2
+    }
+   ],
+   "skills": [
+    {
+     "name": "Stakeholder management",
+     "n": 20,
+     "pct": 69.0
+    },
+    {
+     "name": "Cross-functional leadership",
+     "n": 19,
+     "pct": 65.5
+    },
+    {
+     "name": "Data visualisation",
+     "n": 14,
+     "pct": 48.3
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 12,
+     "pct": 41.4
+    },
+    {
+     "name": "SQL",
+     "n": 10,
+     "pct": 34.5
+    },
+    {
+     "name": "Marketing automation",
+     "n": 10,
+     "pct": 34.5
+    },
+    {
+     "name": "Experimentation",
+     "n": 9,
+     "pct": 31.0
+    },
+    {
+     "name": "Segmentation",
+     "n": 9,
+     "pct": 31.0
+    }
+   ]
+  },
+  "Web/Digital": {
+   "postings": 26,
+   "companies": 22,
+   "tools": [
+    {
+     "name": "Claude / Anthropic",
+     "n": 7,
+     "pct": 26.9
+    },
+    {
+     "name": "Ahrefs",
+     "n": 5,
+     "pct": 19.2
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 5,
+     "pct": 19.2
+    },
+    {
+     "name": "Perplexity",
+     "n": 4,
+     "pct": 15.4
+    },
+    {
+     "name": "Webflow",
+     "n": 4,
+     "pct": 15.4
+    },
+    {
+     "name": "Figma",
+     "n": 4,
+     "pct": 15.4
+    },
+    {
+     "name": "Semrush",
+     "n": 4,
+     "pct": 15.4
+    },
+    {
+     "name": "Google Analytics",
+     "n": 4,
+     "pct": 15.4
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 20,
+     "pct": 76.9
+    },
+    {
+     "name": "SEO",
+     "n": 18,
+     "pct": 69.2
+    },
+    {
+     "name": "AEO / GEO",
+     "n": 14,
+     "pct": 53.8
+    },
+    {
+     "name": "Generative AI",
+     "n": 12,
+     "pct": 46.2
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 12,
+     "pct": 46.2
+    },
+    {
+     "name": "Experimentation",
+     "n": 10,
+     "pct": 38.5
+    },
+    {
+     "name": "Content strategy",
+     "n": 7,
+     "pct": 26.9
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 7,
+     "pct": 26.9
+    }
+   ]
+  },
+  "Product Marketing": {
+   "postings": 89,
+   "companies": 52,
+   "tools": [
+    {
+     "name": "Claude / Anthropic",
+     "n": 7,
+     "pct": 7.9
+    },
+    {
+     "name": "Notion",
+     "n": 5,
+     "pct": 5.6
+    },
+    {
+     "name": "Gong",
+     "n": 5,
+     "pct": 5.6
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 5,
+     "pct": 5.6
+    },
+    {
+     "name": "Salesforce",
+     "n": 4,
+     "pct": 4.5
+    },
+    {
+     "name": "Snowflake",
+     "n": 4,
+     "pct": 4.5
+    },
+    {
+     "name": "Highspot",
+     "n": 4,
+     "pct": 4.5
+    },
+    {
+     "name": "Clay",
+     "n": 2,
+     "pct": 2.2
+    }
+   ],
+   "skills": [
+    {
+     "name": "Messaging",
+     "n": 81,
+     "pct": 91.0
+    },
+    {
+     "name": "Positioning",
+     "n": 77,
+     "pct": 86.5
+    },
+    {
+     "name": "Cross-functional leadership",
+     "n": 53,
+     "pct": 59.6
+    },
+    {
+     "name": "Product launch",
+     "n": 45,
+     "pct": 50.6
+    },
+    {
+     "name": "Sales enablement",
+     "n": 42,
+     "pct": 47.2
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 34,
+     "pct": 38.2
+    },
+    {
+     "name": "Competitive intelligence",
+     "n": 31,
+     "pct": 34.8
+    },
+    {
+     "name": "Demand generation",
+     "n": 27,
+     "pct": 30.3
+    }
+   ]
+  },
+  "Lifecycle/Customer Mktg": {
+   "postings": 20,
+   "companies": 18,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 6,
+     "pct": 30.0
+    },
+    {
+     "name": "Marketo",
+     "n": 6,
+     "pct": 30.0
+    },
+    {
+     "name": "Notion",
+     "n": 2,
+     "pct": 10.0
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 2,
+     "pct": 10.0
+    },
+    {
+     "name": "Tableau",
+     "n": 2,
+     "pct": 10.0
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 17,
+     "pct": 85.0
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 8,
+     "pct": 40.0
+    },
+    {
+     "name": "Segmentation",
+     "n": 7,
+     "pct": 35.0
+    },
+    {
+     "name": "Messaging",
+     "n": 6,
+     "pct": 30.0
+    },
+    {
+     "name": "Localisation",
+     "n": 5,
+     "pct": 25.0
+    },
+    {
+     "name": "Lifecycle marketing",
+     "n": 5,
+     "pct": 25.0
+    },
+    {
+     "name": "Storytelling",
+     "n": 4,
+     "pct": 20.0
+    },
+    {
+     "name": "Demand generation",
+     "n": 4,
+     "pct": 20.0
+    }
+   ]
+  },
+  "Demand Gen/Growth": {
+   "postings": 103,
+   "companies": 61,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 34,
+     "pct": 33.0
+    },
+    {
+     "name": "HubSpot",
+     "n": 18,
+     "pct": 17.5
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 17,
+     "pct": 16.5
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 16,
+     "pct": 15.5
+    },
+    {
+     "name": "Marketo",
+     "n": 15,
+     "pct": 14.6
+    },
+    {
+     "name": "Google Analytics",
+     "n": 11,
+     "pct": 10.7
+    },
+    {
+     "name": "6sense",
+     "n": 10,
+     "pct": 9.7
+    },
+    {
+     "name": "Clay",
+     "n": 9,
+     "pct": 8.7
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 63,
+     "pct": 61.2
+    },
+    {
+     "name": "Demand generation",
+     "n": 51,
+     "pct": 49.5
+    },
+    {
+     "name": "Messaging",
+     "n": 45,
+     "pct": 43.7
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 44,
+     "pct": 42.7
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 35,
+     "pct": 34.0
+    },
+    {
+     "name": "ABM",
+     "n": 26,
+     "pct": 25.2
+    },
+    {
+     "name": "Experimentation",
+     "n": 25,
+     "pct": 24.3
+    },
+    {
+     "name": "Data visualisation",
+     "n": 22,
+     "pct": 21.4
+    }
+   ]
+  },
+  "Comms/PR": {
+   "postings": 37,
+   "companies": 30,
+   "tools": [],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 21,
+     "pct": 56.8
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 18,
+     "pct": 48.6
+    },
+    {
+     "name": "Messaging",
+     "n": 16,
+     "pct": 43.2
+    },
+    {
+     "name": "Public relations",
+     "n": 16,
+     "pct": 43.2
+    },
+    {
+     "name": "Storytelling",
+     "n": 16,
+     "pct": 43.2
+    },
+    {
+     "name": "Positioning",
+     "n": 14,
+     "pct": 37.8
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 13,
+     "pct": 35.1
+    },
+    {
+     "name": "People management",
+     "n": 10,
+     "pct": 27.0
+    }
+   ]
+  },
+  "Partner/Channel": {
+   "postings": 29,
+   "companies": 23,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 5,
+     "pct": 17.2
+    },
+    {
+     "name": "HubSpot",
+     "n": 3,
+     "pct": 10.3
+    },
+    {
+     "name": "Monday.com",
+     "n": 3,
+     "pct": 10.3
+    },
+    {
+     "name": "Snowflake",
+     "n": 2,
+     "pct": 6.9
+    }
+   ],
+   "skills": [
+    {
+     "name": "Stakeholder management",
+     "n": 21,
+     "pct": 72.4
+    },
+    {
+     "name": "Cross-functional leadership",
+     "n": 20,
+     "pct": 69.0
+    },
+    {
+     "name": "Partner marketing",
+     "n": 19,
+     "pct": 65.5
+    },
+    {
+     "name": "Demand generation",
+     "n": 9,
+     "pct": 31.0
+    },
+    {
+     "name": "Positioning",
+     "n": 7,
+     "pct": 24.1
+    },
+    {
+     "name": "Messaging",
+     "n": 7,
+     "pct": 24.1
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 7,
+     "pct": 24.1
+    },
+    {
+     "name": "Event management",
+     "n": 6,
+     "pct": 20.7
+    }
+   ]
+  },
+  "Marketing Leadership": {
+   "postings": 10,
+   "companies": 10,
+   "tools": [
+    {
+     "name": "Claude / Anthropic",
+     "n": 3,
+     "pct": 30.0
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 7,
+     "pct": 70.0
+    },
+    {
+     "name": "Demand generation",
+     "n": 6,
+     "pct": 60.0
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 5,
+     "pct": 50.0
+    },
+    {
+     "name": "Event management",
+     "n": 5,
+     "pct": 50.0
+    },
+    {
+     "name": "ABM",
+     "n": 3,
+     "pct": 30.0
+    },
+    {
+     "name": "Partner marketing",
+     "n": 3,
+     "pct": 30.0
+    },
+    {
+     "name": "Storytelling",
+     "n": 2,
+     "pct": 20.0
+    },
+    {
+     "name": "Data visualisation",
+     "n": 2,
+     "pct": 20.0
+    }
+   ]
+  }
+ },
+ "byStage": {
+  "unlabeled": {
+   "postings": 37,
+   "companies": 14,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 7,
+     "pct": 18.9
+    },
+    {
+     "name": "Clay",
+     "n": 7,
+     "pct": 18.9
+    },
+    {
+     "name": "Notion",
+     "n": 7,
+     "pct": 18.9
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 6,
+     "pct": 16.2
+    },
+    {
+     "name": "Figma",
+     "n": 6,
+     "pct": 16.2
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 5,
+     "pct": 13.5
+    },
+    {
+     "name": "HubSpot",
+     "n": 4,
+     "pct": 10.8
+    },
+    {
+     "name": "Adobe Creative Suite",
+     "n": 4,
+     "pct": 10.8
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 25,
+     "pct": 67.6
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 15,
+     "pct": 40.5
+    },
+    {
+     "name": "Storytelling",
+     "n": 11,
+     "pct": 29.7
+    },
+    {
+     "name": "Demand generation",
+     "n": 10,
+     "pct": 27.0
+    },
+    {
+     "name": "Messaging",
+     "n": 10,
+     "pct": 27.0
+    },
+    {
+     "name": "Product launch",
+     "n": 8,
+     "pct": 21.6
+    },
+    {
+     "name": "Project management",
+     "n": 8,
+     "pct": 21.6
+    },
+    {
+     "name": "Analyst relations",
+     "n": 7,
+     "pct": 18.9
+    }
+   ]
+  },
+  "Series B": {
+   "postings": 44,
+   "companies": 19,
+   "tools": [
+    {
+     "name": "HubSpot",
+     "n": 9,
+     "pct": 20.5
+    },
+    {
+     "name": "Notion",
+     "n": 9,
+     "pct": 20.5
+    },
+    {
+     "name": "Salesforce",
+     "n": 8,
+     "pct": 18.2
+    },
+    {
+     "name": "Perplexity",
+     "n": 8,
+     "pct": 18.2
+    },
+    {
+     "name": "Figma",
+     "n": 6,
+     "pct": 13.6
+    },
+    {
+     "name": "Databricks",
+     "n": 4,
+     "pct": 9.1
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 3,
+     "pct": 6.8
+    },
+    {
+     "name": "Pardot",
+     "n": 3,
+     "pct": 6.8
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 23,
+     "pct": 52.3
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 19,
+     "pct": 43.2
+    },
+    {
+     "name": "Messaging",
+     "n": 16,
+     "pct": 36.4
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 12,
+     "pct": 27.3
+    },
+    {
+     "name": "Positioning",
+     "n": 11,
+     "pct": 25.0
+    },
+    {
+     "name": "Event management",
+     "n": 11,
+     "pct": 25.0
+    },
+    {
+     "name": "Product launch",
+     "n": 9,
+     "pct": 20.5
+    },
+    {
+     "name": "Sales enablement",
+     "n": 8,
+     "pct": 18.2
+    }
+   ]
+  },
+  "Series C/D": {
+   "postings": 55,
+   "companies": 19,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 16,
+     "pct": 29.1
+    },
+    {
+     "name": "HubSpot",
+     "n": 14,
+     "pct": 25.5
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 14,
+     "pct": 25.5
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 10,
+     "pct": 18.2
+    },
+    {
+     "name": "Snowflake",
+     "n": 8,
+     "pct": 14.5
+    },
+    {
+     "name": "Figma",
+     "n": 6,
+     "pct": 10.9
+    },
+    {
+     "name": "Marketo",
+     "n": 5,
+     "pct": 9.1
+    },
+    {
+     "name": "Canva",
+     "n": 5,
+     "pct": 9.1
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 30,
+     "pct": 54.5
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 29,
+     "pct": 52.7
+    },
+    {
+     "name": "Messaging",
+     "n": 28,
+     "pct": 50.9
+    },
+    {
+     "name": "Demand generation",
+     "n": 23,
+     "pct": 41.8
+    },
+    {
+     "name": "Positioning",
+     "n": 16,
+     "pct": 29.1
+    },
+    {
+     "name": "Event management",
+     "n": 14,
+     "pct": 25.5
+    },
+    {
+     "name": "ABM",
+     "n": 13,
+     "pct": 23.6
+    },
+    {
+     "name": "Project management",
+     "n": 12,
+     "pct": 21.8
+    }
+   ]
+  },
+  "Series A": {
+   "postings": 34,
+   "companies": 25,
+   "tools": [
+    {
+     "name": "HubSpot",
+     "n": 6,
+     "pct": 17.6
+    },
+    {
+     "name": "Salesforce",
+     "n": 5,
+     "pct": 14.7
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 4,
+     "pct": 11.8
+    },
+    {
+     "name": "Figma",
+     "n": 4,
+     "pct": 11.8
+    },
+    {
+     "name": "Notion",
+     "n": 3,
+     "pct": 8.8
+    },
+    {
+     "name": "Google Analytics",
+     "n": 3,
+     "pct": 8.8
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 3,
+     "pct": 8.8
+    },
+    {
+     "name": "Slack",
+     "n": 3,
+     "pct": 8.8
+    }
+   ],
+   "skills": [
+    {
+     "name": "Messaging",
+     "n": 14,
+     "pct": 41.2
+    },
+    {
+     "name": "Cross-functional leadership",
+     "n": 10,
+     "pct": 29.4
+    },
+    {
+     "name": "Positioning",
+     "n": 9,
+     "pct": 26.5
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 9,
+     "pct": 26.5
+    },
+    {
+     "name": "Product launch",
+     "n": 8,
+     "pct": 23.5
+    },
+    {
+     "name": "Sales enablement",
+     "n": 8,
+     "pct": 23.5
+    },
+    {
+     "name": "Demand generation",
+     "n": 7,
+     "pct": 20.6
+    },
+    {
+     "name": "Storytelling",
+     "n": 6,
+     "pct": 17.6
+    }
+   ]
+  },
+  "Scale": {
+   "postings": 133,
+   "companies": 21,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 29,
+     "pct": 21.8
+    },
+    {
+     "name": "Marketo",
+     "n": 18,
+     "pct": 13.5
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 18,
+     "pct": 13.5
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 16,
+     "pct": 12.0
+    },
+    {
+     "name": "Figma",
+     "n": 11,
+     "pct": 8.3
+    },
+    {
+     "name": "HubSpot",
+     "n": 10,
+     "pct": 7.5
+    },
+    {
+     "name": "Clay",
+     "n": 7,
+     "pct": 5.3
+    },
+    {
+     "name": "Looker",
+     "n": 7,
+     "pct": 5.3
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 84,
+     "pct": 63.2
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 63,
+     "pct": 47.4
+    },
+    {
+     "name": "Demand generation",
+     "n": 55,
+     "pct": 41.4
+    },
+    {
+     "name": "Messaging",
+     "n": 49,
+     "pct": 36.8
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 40,
+     "pct": 30.1
+    },
+    {
+     "name": "Positioning",
+     "n": 37,
+     "pct": 27.8
+    },
+    {
+     "name": "Event management",
+     "n": 32,
+     "pct": 24.1
+    },
+    {
+     "name": "Storytelling",
+     "n": 26,
+     "pct": 19.5
+    }
+   ]
+  },
+  "Public": {
+   "postings": 156,
+   "companies": 21,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 42,
+     "pct": 26.9
+    },
+    {
+     "name": "Marketo",
+     "n": 27,
+     "pct": 17.3
+    },
+    {
+     "name": "Tableau",
+     "n": 14,
+     "pct": 9.0
+    },
+    {
+     "name": "Claude / Anthropic",
+     "n": 14,
+     "pct": 9.0
+    },
+    {
+     "name": "6sense",
+     "n": 8,
+     "pct": 5.1
+    },
+    {
+     "name": "Canva",
+     "n": 7,
+     "pct": 4.5
+    },
+    {
+     "name": "Figma",
+     "n": 7,
+     "pct": 4.5
+    },
+    {
+     "name": "ChatGPT / OpenAI",
+     "n": 6,
+     "pct": 3.8
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 108,
+     "pct": 69.2
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 85,
+     "pct": 54.5
+    },
+    {
+     "name": "Messaging",
+     "n": 73,
+     "pct": 46.8
+    },
+    {
+     "name": "AI workflow automation",
+     "n": 67,
+     "pct": 42.9
+    },
+    {
+     "name": "Event management",
+     "n": 50,
+     "pct": 32.1
+    },
+    {
+     "name": "Positioning",
+     "n": 49,
+     "pct": 31.4
+    },
+    {
+     "name": "Demand generation",
+     "n": 47,
+     "pct": 30.1
+    },
+    {
+     "name": "Project management",
+     "n": 44,
+     "pct": 28.2
+    }
+   ]
+  },
+  "PE-owned": {
+   "postings": 33,
+   "companies": 10,
+   "tools": [
+    {
+     "name": "Salesforce",
+     "n": 6,
+     "pct": 18.2
+    },
+    {
+     "name": "Highspot",
+     "n": 4,
+     "pct": 12.1
+    },
+    {
+     "name": "Slack",
+     "n": 3,
+     "pct": 9.1
+    },
+    {
+     "name": "Tableau",
+     "n": 3,
+     "pct": 9.1
+    },
+    {
+     "name": "Ahrefs",
+     "n": 3,
+     "pct": 9.1
+    },
+    {
+     "name": "Asana",
+     "n": 3,
+     "pct": 9.1
+    },
+    {
+     "name": "Google Analytics",
+     "n": 2,
+     "pct": 6.1
+    },
+    {
+     "name": "Marketo",
+     "n": 2,
+     "pct": 6.1
+    }
+   ],
+   "skills": [
+    {
+     "name": "Cross-functional leadership",
+     "n": 21,
+     "pct": 63.6
+    },
+    {
+     "name": "Demand generation",
+     "n": 14,
+     "pct": 42.4
+    },
+    {
+     "name": "Stakeholder management",
+     "n": 13,
+     "pct": 39.4
+    },
+    {
+     "name": "Messaging",
+     "n": 12,
+     "pct": 36.4
+    },
+    {
+     "name": "SEO",
+     "n": 8,
+     "pct": 24.2
+    },
+    {
+     "name": "Positioning",
+     "n": 8,
+     "pct": 24.2
+    },
+    {
+     "name": "AEO / GEO",
+     "n": 7,
+     "pct": 21.2
+    },
+    {
+     "name": "Project management",
+     "n": 7,
+     "pct": 21.2
+    }
+   ]
+  }
+ }
+}
